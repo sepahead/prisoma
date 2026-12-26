@@ -3,35 +3,35 @@
     {
       "bytes": 25507,
       "path": "claim_evidence_ledger.json",
-      "sha256": "eda1f02b53cb202871c450d7b1bb2cb1690892bf742b5cc129bc7015bfdb2be2"
+      "sha256": "9787b4a89d228901d8f2c7b512388924aecf439665715e2cf8791bc9e66ac934"
     },
     {
       "bytes": 5677,
       "path": "defect_register.json",
-      "sha256": "44eb8022caf4762e17cb37980b56f6f7f3324f94b511de9bada4b8cc97a4f5ec"
+      "sha256": "9dfcb64a6cb5966d8a2a01c1e58b8b7a14975869a24f5b0242b02e8ac917a785"
     },
     {
       "bytes": 7158,
       "path": "draft_release_manifest.json",
-      "sha256": "85e0152bf610044416e87ffbbcd32831d8e006cacf8122cf31782f03385ff94a"
+      "sha256": "fdcc44e1159032c7e9b2b72b0bba3d96481dc9cdf133a2b49cb33fc72a1a16d3"
     },
     {
       "bytes": 8502,
       "path": "evidence_receipts.json",
-      "sha256": "63fc493c44fd153c27763ac7674d4966d1be7946f7a41c8ace7b5ba140c9530d"
+      "sha256": "e879e19061fbf5d99133a129c98ebdf1dd93d4b81c7e7b46262046f8d501d6d0"
     },
     {
       "bytes": 1371885,
       "path": "source_inventory.json",
-      "sha256": "51df347e40ec259d211e445d84f1d42d8ababa670fcff85a75e62294a748881c"
+      "sha256": "699cffb8d00b011e4d429425216c47e1c902ec0847db835f1ec694be4ecbd53a"
     },
     {
       "bytes": 5080203,
       "path": "task_lens_ledger.json",
-      "sha256": "2a8a1a81255cdf8badf5a35c3663bd0b8054073d0523a020913111fda7dddd33"
+      "sha256": "3e0899b04bef218911324bd79ec7a9f4e1b8dd190088221fb304e6c1a830dcea"
     }
   ],
-  "candidate_state_sha256": "fd949316ea5345c06d50f2daf71c3af476e3baeb3e3b150b454c61693c93f26e",
+  "candidate_state_sha256": "859bacd1e3c11df98a0a814f47c685ed375ae5462b903d250d9aabce08249158",
   "project": "prisoma",
   "published": false,
   "record_type": "candidate_artifact_manifest",

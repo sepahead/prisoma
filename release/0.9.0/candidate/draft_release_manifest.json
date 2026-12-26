@@ -56,11 +56,11 @@
     }
   ],
   "component_semantic_sha256": {
-    "claim_evidence_ledger.json": "9085cf9293c6509f4c971395abe52f74cd473c54051b7b520d6c45ce4e7e813e",
-    "defect_register.json": "6bdf29c4bff93dbe49474dc21e8a59528bec8662cb418bca8059d0926fa4e48f",
-    "evidence_receipts.json": "7f1cbfdfa12c0fe7cb14e760033fa6226efc4140cec0c93b5446619d2de90b46",
-    "source_inventory.json": "9e33f8e50ee1e66c222083f6f44b94189145f8605be14427b0cd61b4d19f2913",
-    "task_lens_ledger.json": "d20d443795477c44b5348211d0c123dbf6cbe4375d0a085c21537c5f27a20150"
+    "claim_evidence_ledger.json": "a2dedcf46a80ebc42f40f043d2c4dbf3b9e6eb31626464feb874eddfacc0f32a",
+    "defect_register.json": "66b7679602da7b1f49070499f650f96361315c832ca71dd640cc508f8441fc9c",
+    "evidence_receipts.json": "4d75279d199d48bdb226883567f585f883889175a396daea9532f1976c3b6e52",
+    "source_inventory.json": "ebcd2818e4e803413ed7f78a1ea685d6055e7ac3034878291d9e5c787f37035e",
+    "task_lens_ledger.json": "8cae11a19b31d7288155c5808ea36678b2d333982082bbc08377b764911b824a"
   },
   "cross_repository_qualification": [],
   "datasets": [],
@@ -171,8 +171,8 @@
   },
   "signatures": [],
   "source": {
-    "candidate_state_sha256": "fd949316ea5345c06d50f2daf71c3af476e3baeb3e3b150b454c61693c93f26e",
-    "commit": "edde07b637ecbff7bbfaf9c818c841abef151b0d",
+    "candidate_state_sha256": "859bacd1e3c11df98a0a814f47c685ed375ae5462b903d250d9aabce08249158",
+    "commit": "562c387cec8c672fb55e706dd96c63127e8df48a",
     "commit_role": "clean_HEAD_at_candidate_capture_not_publication_identity",
     "repository": "https://github.com/sepahead/prisoma",
     "tree_clean": true
@@ -180,9 +180,9 @@
   "source_candidate": {
     "clean": true,
     "exact_pushed_commit": null,
-    "head_commit_at_capture": "edde07b637ecbff7bbfaf9c818c841abef151b0d",
+    "head_commit_at_capture": "562c387cec8c672fb55e706dd96c63127e8df48a",
     "state": "clean_source_snapshot",
-    "state_sha256": "fd949316ea5345c06d50f2daf71c3af476e3baeb3e3b150b454c61693c93f26e"
+    "state_sha256": "859bacd1e3c11df98a0a814f47c685ed375ae5462b903d250d9aabce08249158"
   },
   "submodules": [
     {
