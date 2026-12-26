@@ -13,7 +13,7 @@ It then checks the causal chain from each world observation through the controll
 Only then does it write a new journal with a header, one record for each step, and a finish record, each chained to the one before by its digest.
 A separate verification checks a journal without the run.
 
-The package pins the NCP 2 Rust core, `sepahead-ncp-core` 2.0.0, to one immutable Git revision of the public NCP repository.
+The package pins the NCP 2 Rust core, `sepahead-ncp-core` 2.0.0-rc.7, to one immutable Git revision of the public NCP repository.
 It replaces the NCP 1 local capture, `prisoma-ncp-local-capture`, whose three-producer local contract the Git history keeps.
 
 ## Build and run

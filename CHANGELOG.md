@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Moved the NCP 2 loop capture, `crates/ncp-loop-capture`, to revision 7 of the NCP 2
+  specification: the Rust core `sepahead-ncp-core` 2.0.0-rc.7 at NCP commit
+  `51de40f4ba00d39da3d9f55898903bb7bde256dd`. The capture needs no source change, and the
+  recorded CREBAIN runs verify as before.
+
 - New advisories: the root lock raises `arrow-buffer`, `arrow-data`, and `arrow-schema` from 58.3.0
   to 58.4.1 (RUSTSEC-2026-0442, out-of-bounds reads through RunEndEncoded arrays) and `rustix`
   from 1.1.4 to 1.1.6 (RUSTSEC-2026-0486, unsound `xattr` functions); `crates/ncp-observer`
