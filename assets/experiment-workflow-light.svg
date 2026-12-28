@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1120" width="1200" height="1120" role="img" aria-labelledby="title description">
+<title id="title">Prisoma: experiment ordering and component ownership</title><desc id="description">Implemented affine reference: freeze one complete state and at least two supported actions; commit forecasts and scores; execute only the selected action through Agent Bridge; commit the receipt; obtain independent restored branch labels; compare and verify. Separate LeWM one-input inference and CREBAIN pending integration are not joined into a completed learned-model study. PID has four gates. Rerun is a derived consumer.</desc>
+<defs><linearGradient id="header" x2="1" y2="1"><stop stop-color="#EFE9DB"/><stop offset="1" stop-color="#E6DEC9"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L8 5L1 9" fill="none" stroke="#58488A" stroke-width="2"/></marker></defs>
+<rect width="1200" height="1120" rx="24" fill="#F7F3E9"/>
+<path d="M24 0H1176Q1200 0 1200 24V145H0V24Q0 0 24 0" fill="url(#header)"/>
+<g font-family="'Source Sans Pro','Source Sans 3',-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" fill="#2C3E50">
+<text x="48" y="49" font-size="16" font-weight="650" fill="#58488A">PRISOMA  /  EXPERIMENT SEMANTICS</text>
+<text x="48" y="92" font-size="34" font-weight="650" fill="#1F3F60">Forecast first. Compare with later outcomes.</text>
+<text x="48" y="127" font-size="18" font-weight="400" fill="#596A73">Implemented ordering reference · deterministic affine model · no scientific study result</text>
+<rect x="48" y="176" width="320" height="170" rx="16" fill="#FCFBF7" stroke="#58488A" stroke-width="1.5"/>
+<circle cx="76" cy="207" r="15" fill="#E6E2F2"/>
+<text x="70" y="213" font-size="18" font-weight="700" fill="#58488A">1</text>
+<text x="101" y="215" font-size="22" font-weight="650" fill="#1F3F60">Freeze the decision</text>
+<text x="70" y="256" font-size="19" font-weight="400" fill="#455666">One complete saved state</text>
+<text x="70" y="284" font-size="19" font-weight="400" fill="#455666">Same permitted observations</text>
+<text x="70" y="312" font-size="19" font-weight="400" fill="#455666">Ordered pool · at least 2 actions</text>
+<rect x="440" y="176" width="320" height="170" rx="16" fill="#FCFBF7" stroke="#58488A" stroke-width="1.5"/>
+<circle cx="468" cy="207" r="15" fill="#E6E2F2"/>
+<text x="462" y="213" font-size="18" font-weight="700" fill="#58488A">2</text>
+<text x="493" y="215" font-size="22" font-weight="650" fill="#1F3F60">Forecast and commit</text>
+<text x="462" y="256" font-size="19" font-weight="400" fill="#455666">Query every candidate</text>
+<text x="462" y="284" font-size="19" font-weight="400" fill="#455666">Bind each prediction and score</text>
+<text x="462" y="312" font-size="19" font-weight="400" fill="#455666">Keep reference labels closed</text>
+<rect x="832" y="176" width="320" height="170" rx="16" fill="#FCFBF7" stroke="#58488A" stroke-width="1.5"/>
+<circle cx="860" cy="207" r="15" fill="#E6E2F2"/>
+<text x="854" y="213" font-size="18" font-weight="700" fill="#58488A">3</text>
+<text x="885" y="215" font-size="22" font-weight="650" fill="#1F3F60">Execute the selection</text>
+<text x="854" y="256" font-size="19" font-weight="400" fill="#455666">Frozen rule chooses one action</text>
+<text x="854" y="284" font-size="19" font-weight="400" fill="#455666">Agent Bridge owns mutation</text>
+<text x="854" y="312" font-size="19" font-weight="400" fill="#455666">Commit the execution receipt</text>
+<rect x="832" y="434" width="320" height="170" rx="16" fill="#FCFBF7" stroke="#58488A" stroke-width="1.5"/>
+<circle cx="860" cy="465" r="15" fill="#E6E2F2"/>
+<text x="854" y="471" font-size="18" font-weight="700" fill="#58488A">4</text>
+<text x="885" y="473" font-size="22" font-weight="650" fill="#1F3F60">Label restored branches</text>
+<text x="854" y="514" font-size="19" font-weight="400" fill="#455666">Restore the same saved state</text>
+<text x="854" y="542" font-size="19" font-weight="400" fill="#455666">One branch for each candidate</text>
+<text x="854" y="570" font-size="19" font-weight="400" fill="#455666">Obtain later reference outcomes</text>
+<rect x="440" y="434" width="320" height="170" rx="16" fill="#FCFBF7" stroke="#58488A" stroke-width="1.5"/>
+<circle cx="468" cy="465" r="15" fill="#E6E2F2"/>
+<text x="462" y="471" font-size="18" font-weight="700" fill="#58488A">5</text>
+<text x="493" y="473" font-size="22" font-weight="650" fill="#1F3F60">Compare fairly</text>
+<text x="462" y="514" font-size="19" font-weight="400" fill="#455666">Forecast error ≠ decision value</text>
+<text x="462" y="542" font-size="19" font-weight="400" fill="#455666">Match inputs and compute</text>
+<text x="462" y="570" font-size="19" font-weight="400" fill="#455666">Retain failures and abstentions</text>
+<rect x="48" y="434" width="320" height="170" rx="16" fill="#FCFBF7" stroke="#58488A" stroke-width="1.5"/>
+<circle cx="76" cy="465" r="15" fill="#E6E2F2"/>
+<text x="70" y="471" font-size="18" font-weight="700" fill="#58488A">6</text>
+<text x="101" y="473" font-size="22" font-weight="650" fill="#1F3F60">Verify the evidence</text>
+<text x="70" y="514" font-size="19" font-weight="400" fill="#455666">Rejoin forecasts and execution</text>
+<text x="70" y="542" font-size="19" font-weight="400" fill="#455666">Check branch identity and replay</text>
+<text x="70" y="570" font-size="19" font-weight="400" fill="#455666">Keep derived views read-only</text>
+<path d="M368 259H433" fill="none" stroke="#58488A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M760 259H825" fill="none" stroke="#58488A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M992 346V426" fill="none" stroke="#58488A" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="704" y="389" font-size="18" font-weight="400" fill="#58488A">Receipt precedes labels</text>
+<path d="M832 517H767" fill="none" stroke="#58488A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M440 517H375" fill="none" stroke="#58488A" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="48" y="655" font-size="25" font-weight="650" fill="#1F3F60">Separate components, separate evidence</text>
+<rect x="48" y="680" width="540" height="166" rx="16" fill="#FCFBF7" stroke="#1F6968" stroke-width="1.5"/>
+<text x="72" y="714" font-size="23" font-weight="650" fill="#1F6968">LeWM · real local model execution</text>
+<text x="72" y="752" font-size="20" font-weight="400" fill="#455666">One frozen PushT input · CPU and MPS</text>
+<text x="72" y="781" font-size="20" font-weight="400" fill="#455666">30 × 300 CEM · two source constructions</text>
+<text x="72" y="810" font-size="20" font-weight="400" fill="#455666">Standardized inputs · no raw action or label</text>
+<rect x="612" y="680" width="540" height="166" rx="16" fill="#FCFBF7" stroke="#B28218" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="636" y="714" font-size="23" font-weight="650" fill="#916400">CREBAIN · selected environment</text>
+<text x="636" y="752" font-size="20" font-weight="400" fill="#455666">Owns world, dynamics, and observations</text>
+<text x="636" y="781" font-size="20" font-weight="400" fill="#455666">Prisoma embodied adapter under qualification</text>
+<text x="636" y="810" font-size="20" font-weight="400" fill="#455666">Complete learned experiment remains open</text>
+<rect x="48" y="873" width="350" height="123" rx="16" fill="#FCFBF7" stroke="#D2E0E2" stroke-width="1.5"/>
+<text x="70" y="905" font-size="22" font-weight="650" fill="#58488A">PID analysis</text>
+<text x="70" y="939" font-size="18" font-weight="400" fill="#455666">Pinned pid-rs · four separate gates</text>
+<text x="70" y="968" font-size="18" font-weight="400" fill="#455666">No candidate-target injection</text>
+<rect x="425" y="873" width="350" height="123" rx="16" fill="#FCFBF7" stroke="#D2E0E2" stroke-width="1.5"/>
+<text x="447" y="905" font-size="22" font-weight="650" fill="#1F6968">Rerun</text>
+<text x="447" y="939" font-size="18" font-weight="400" fill="#455666">Derived recording and inspection</text>
+<text x="447" y="968" font-size="18" font-weight="400" fill="#455666">No experiment control authority</text>
+<rect x="802" y="873" width="350" height="123" rx="16" fill="#FCFBF7" stroke="#D2E0E2" stroke-width="1.5"/>
+<text x="824" y="905" font-size="22" font-weight="650" fill="#1F3F60">Native NCP capture</text>
+<text x="824" y="939" font-size="18" font-weight="400" fill="#455666">Optional causal-exchange journal</text>
+<text x="824" y="968" font-size="18" font-weight="400" fill="#455666">Separate from schema-2 study logs</text>
+<text x="48" y="1042" font-size="18" font-weight="400" fill="#596A73">Arrows: reference execution order. Dashed boundary: integration still under qualification.</text>
+<text x="48" y="1080" font-size="18" font-weight="400" fill="#596A73">M2 and W1–W3 remain open. Model forecasts, reference outcomes, and physical measurements are distinct.</text>
+</g></svg>

@@ -8,8 +8,10 @@ This guide explains its implemented reference and the separate learned-model eng
 It does not freeze or complete a scientific study.
 
 <picture>
-  <source media="(max-width: 640px)" srcset="../assets/experiment-workflow-mobile.svg">
-  <img src="../assets/experiment-workflow.svg" width="1200" alt="The exact-fork reference commits forecasts before executing the selected action through Agent Bridge. Independent restored branches provide later labels. LeWM and CREBAIN have separate implementation boundaries.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="../assets/experiment-workflow-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/experiment-workflow.svg">
+  <source media="(max-width: 760px)" srcset="../assets/experiment-workflow-mobile-light.svg">
+  <img src="../assets/experiment-workflow-light.svg" width="1200" alt="The exact-fork reference commits forecasts before executing the selected action through Agent Bridge. Independent restored branches provide later labels. LeWM and CREBAIN have separate implementation boundaries.">
 </picture>
 
 [Wide SVG](../assets/experiment-workflow.svg) ·

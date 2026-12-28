@@ -15,8 +15,10 @@ Runnable engineering components are available. M2 and the W1–W3 scientific stu
 The [v13.0 grand plan](grandplan.md) owns the research design.
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/experiment-workflow-mobile.svg">
-  <img src="assets/experiment-workflow.svg" width="1200" alt="Prisoma experiment: freeze one state and candidate actions, commit forecasts, execute the selection through Agent Bridge, then label independent restored branches. LeWM inference and CREBAIN integration have separate evidence boundaries.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/experiment-workflow-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experiment-workflow.svg">
+  <source media="(max-width: 760px)" srcset="assets/experiment-workflow-mobile-light.svg">
+  <img src="assets/experiment-workflow-light.svg" width="1200" alt="Prisoma experiment: freeze one state and candidate actions, commit forecasts, execute the selection through Agent Bridge, then label independent restored branches. LeWM inference and CREBAIN integration have separate evidence boundaries.">
 </picture>
 
 <a href="https://raw.githubusercontent.com/sepahead/prisoma/main/assets/figures/experiment-workflow.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a>
