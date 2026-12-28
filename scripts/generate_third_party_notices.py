@@ -327,7 +327,8 @@ def rust_direct_dependencies() -> list[tuple[str, str, str]]:
         raise NoticeGenerationError(
             "cargo metadata workspace_members are duplicated or unresolved"
         )
-    workspace_names = {by_id[i]["name"] for i in workspace_ids}
+    # A local compatibility package can share a registry package's name.
+    # Only the actual workspace package IDs are first-party dependencies.
 
     direct_ids: set[str] = set()
     for index, node in enumerate(meta["resolve"]["nodes"]):
@@ -357,7 +358,7 @@ def rust_direct_dependencies() -> list[tuple[str, str, str]]:
     rows: set[tuple[str, str, str]] = set()
     for dep_id in direct_ids:
         pkg = by_id.get(dep_id)
-        if pkg is None or pkg["name"] in workspace_names:
+        if pkg is None or dep_id in workspace_ids:
             continue
         license_ = pkg.get("license") or pkg.get("license_file") or "UNKNOWN"
         rows.add((pkg["name"], pkg["version"], license_))

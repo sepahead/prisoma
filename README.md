@@ -55,7 +55,8 @@ See the [adapter boundaries](ARCHITECTURE.md#34-viewer-layer-pid-rerun).
 | Exact-fork decision reference | Compare a fixed action pool, execute the selection, label restored branches, and verify replay | Deterministic affine software control, not W1 or W2 |
 | [LeWM engineering adapter](docs/lewm/README.md) | Run verified pretrained weights on real PushT images and inspect complete CPU/MPS search traces | One frozen input, no raw action execution or outcome labels |
 | [Offline analysis](EXPERIMENTS.md) | Evaluate strict artifacts with simple baselines and optional named PID routes | Support, split, measure, estimator, and application limits remain explicit |
-| [NCP capture](integrations/ncp-transcript/README.md) | Preserve original exchanges for independently selected peers, including large frame sequences | Separate native NEST and CREBAIN source runs; complete embodied experiment remains open |
+| [NCP 2 loop capture](crates/ncp-loop-capture/README.md) | Check completed CREBAIN client transcripts and import each world and controller step | Offline journal, not a controller or the canonical experiment log |
+| [Modular NCP capture](integrations/ncp-transcript/README.md) | Preserve original exchanges for independently selected peers, including large frame sequences | Separate native NEST and CREBAIN source runs; complete embodied experiment remains open |
 | [Agent Bridge](ARCHITECTURE.md#32-contract-layer-pid-bridge) | Dispatch typed local operations and record accepted requests and responses | Local profiles, not a qualified remote-security system |
 | [CREBAIN sensor execution](integrations/agent-bridge/README.md) | Control a selected sensor session through Agent Bridge and reconstruct its original NCP exchanges | Native M1 RGB/thermal/acoustic comparison; no learned policy, branch labels, or real-time qualification |
 | [Checkpoint collection](docs/E1_REFERENCE.md#canonical-collection) | Record forecasts, canonical continuation, and independent restored labels | Native E1 completed 112 study episodes; the useful forecast margin was not met |
@@ -155,7 +156,11 @@ Two RGB cameras supply two sensor instances and one modality.
 A frame that is not due is absent from that tick's payload roster.
 It does not become a zero-valued observation.
 
-For exchange recording alone, select the [modular NCP transcript](integrations/ncp-transcript/README.md).
+For a completed NCP 2 closed-loop run, use the [Rust loop importer](crates/ncp-loop-capture/README.md).
+It verifies the client recordings from `crebain-ncp-loop` without sending requests.
+Run `prisoma-ncp-loop-capture --version` to identify its linked NCP verifier.
+
+For the separate `ncp-local` exchange format, select the [modular NCP transcript](integrations/ncp-transcript/README.md).
 It preserves original NCP payload bytes for the chosen peers and checks terminal acknowledgements.
 CREBAIN's capture hook records sensor reads before releasing their source buffers.
 The separate [native capture case](integrations/ncp-transcript/README.md#crebain-sensor-capture) reconstructed all 44 RGB, thermal, and pressure payloads.

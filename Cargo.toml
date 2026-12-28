@@ -4,6 +4,7 @@ members = [
     "crates/pid-bridge",
     "crates/pid-rerun",
     "crates/pid-sim",
+    "crates/rstar-parry-compat",
 ]
 # Keep the default build on the contract and execution core. Protocol
 # references, legacy sensitivity, analysis, Rerun, Rapier, and WebSocket are
@@ -35,3 +36,9 @@ repository = "https://github.com/sepahead/prisoma"
 # `deny` keeps project-authored unsafe code a hard error while remaining composable with audited
 # third-party macro expansions (notably ndarray's `s!`, which carries a local lint allowance).
 unsafe_code = "deny"
+
+[patch.crates-io]
+# Parry's 3D mesh index needs just Point and RTree. Its rstar 0.13 requirement
+# pins heapless 0.8. Use the upstream 0.14 implementation and heapless 0.9.4.
+# Remove this compatibility layer once Parry accepts that version directly.
+rstar = { path = "crates/rstar-parry-compat" }

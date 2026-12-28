@@ -79,10 +79,22 @@
       "cost": "fast"
     },
     {
+      "id": "reviewed-maintenance",
+      "when": "a Rust graph or its policy changes, in addition to the three unmodified excluded-package gates",
+      "command": "python3 -IBS scripts/check_maintenance.py viewer && python3 -IBS scripts/check_maintenance.py observer",
+      "cost": "medium"
+    },
+    {
       "id": "notices",
       "when": "a dependency changes",
       "command": "just notices-check",
       "cost": "fast"
+    },
+    {
+      "id": "ncp-loop-capture",
+      "when": "NCP 2 capture or its pinned verifier changes",
+      "command": "just ncp-loop-capture-check && uv run --no-sync pytest -q tests/python/test_ncp_loop_capture_sdk.py",
+      "cost": "medium"
     },
     {
       "id": "candidate-identities",
@@ -134,7 +146,7 @@
   "ecosystem": [
     {
       "repository": "sepahead/NCP",
-      "relation": "observer migrated to the exact 1.0.0-rc.1 candidate 2819dae"
+      "relation": "NCP 2 offline loop capture pins the Rust core in crates/ncp-loop-capture/Cargo.toml. The modular Python ncp-local capture and wire 1.0 observer (1.0.0-rc.1 at 2819dae) are separate."
     },
     {
       "repository": "sepahead/pid-rs",

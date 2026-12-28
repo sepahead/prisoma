@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+- Updated the workspace, application bridge and two observer locks. The optional Rapier path now uses
+  rstar 0.14.0 and heapless 0.9.4 through a private adapter. Dependency notices distinguish local and registry package identities.
+- Keep the two [maintenance notices](SECURITY.md#dependency-maintenance) visible on their reviewed paths.
+  The NCP 2 importer gets neither exception. Correct the older observer's transport record to match its existing backport.
+
+- Pinned the NCP 2 loop importer to revision 8, `sepahead-ncp-core` 2.0.0-rc.8 at
+  `52716db0f7448b1caf7ddc1bb9ddd788d34f69a0`. The older recordings keep their original identities.
+
+- The NCP 2 loop importer checks both sides of `open` against the expected role and contract.
+  It rejects a single controller recording listed under different names.
+  Journal verification now checks the declared peer roster at each step.
+  `prisoma-ncp-loop-capture --version` identifies the linked verifier, not the producer.
+
 - Moved the NCP 2 loop capture, `crates/ncp-loop-capture`, to revision 7 of the NCP 2
   specification: the Rust core `sepahead-ncp-core` 2.0.0-rc.7 at NCP commit
   `51de40f4ba00d39da3d9f55898903bb7bde256dd`. The capture needs no source change, and the

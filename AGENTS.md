@@ -280,6 +280,8 @@ Use these additional gates when their surfaces change:
 
 The candidate audit binds a source capture. It is not evidence for a future commit.
 Use CI's exact cargo-deny 0.20.2 for dependency checks.
+Run `python3 -IBS scripts/check_maintenance.py viewer` and `python3 -IBS scripts/check_maintenance.py observer` for the two [reviewed paths](SECURITY.md#dependency-maintenance).
+Keep every other manifest on the strict policy. Do not update the path digests without reviewing the new graph.
 Record the advisory revision and its date. Use a private database path when a shared cache cannot satisfy the selected revision.
 Distinguish a scoped source milestone from a complete immutable operational release.
 

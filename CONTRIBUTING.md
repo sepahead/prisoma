@@ -121,13 +121,16 @@ Also run the checks appropriate to the files changed:
 
 ```bash
 cargo test --locked --manifest-path crates/ncp-observer/Cargo.toml
-cargo deny --locked check
-cargo deny --locked --manifest-path crates/ncp-observer/Cargo.toml check
+python3 -IBS scripts/check_maintenance.py viewer
+python3 -IBS scripts/check_maintenance.py observer
+cargo-deny --log-level warn --manifest-path crates/engram-managed-observer/Cargo.toml --locked check
+cargo-deny --log-level warn --manifest-path crates/ncp-loop-capture/Cargo.toml --config deny.toml --locked --all-features check
+cargo-deny --log-level warn --manifest-path crates/agent-bridge-python/Cargo.toml --config deny.toml --locked --all-features check
 just formal
 ```
 
-Run the NCP checks when its excluded crate or lock changes. Run both advisory checks when a Rust
-manifest, lock, or policy changes. Run `just formal` when a formal model, its registry, or its
+Run the corresponding NCP checks when an excluded crate or lock changes. Run all five dependency checks when a Rust
+manifest, lock, or policy changes. See the [two reviewed maintenance notices](SECURITY.md#dependency-maintenance). Run `just formal` when a formal model, its registry, or its
 runner changes. It requires exact Z3 4.16.0.
 Use exact cargo-deny 0.20.2, matching the CI binary. Record the selected advisory revision and date.
 

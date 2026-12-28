@@ -14,7 +14,7 @@
   "scope": "current repository capability and evidence state; software fixtures are not scientific validation",
   "source_catalog": {
     "path": "protocols/capability_catalog_v1.json",
-    "sha256": "572bc098f11f3f26c00449fe510d779e9554bf295dda78403ab570e50f36ad88"
+    "sha256": "07907fac50f6b7db5590fd717240ef35a91e8a7e1adfd46b88834aff4891face"
   },
   "hash_contract": "SHA-256 over domain tag plus sorted repository-relative path and byte-length framed file contents; excluded tree parts are .git, target, __pycache__, .pytest_cache, and .ruff_cache; justfile is an implicit revision input for every advertised just recipe",
   "row_count": 34,
@@ -34,7 +34,7 @@
       "feature_id": "analysis.estimate_abstention",
       "feature": "Report-first PID estimate eligibility and abstention",
       "status": "tested",
-      "exact_revision": "pid-rs@796c11e70f009634b853dc4ada6f565563d82f51; local-sha256:a0d7fdcfab8bae72b6f2757d18d362e52432d7ce911450e074d3aa573aa57cf0",
+      "exact_revision": "pid-rs@796c11e70f009634b853dc4ada6f565563d82f51; local-sha256:c2da1535992bb45e439e7c40a98898a441faf733a783197c99ccd69bbbdeab45",
       "revision_inputs": [
         "crates/pid-sim",
         "pid-rs",
@@ -75,7 +75,7 @@
       "feature_id": "bridge.agent_control_plane",
       "feature": "Agent Bridge typed control plane",
       "status": "tested",
-      "exact_revision": "local-sha256:2cca44a356c6b1b044d0e31a094dcf47f9df1099fe8daee42b49d6d0da443fef",
+      "exact_revision": "local-sha256:65af3ab4e4988634d9de3137202dcd7341d8bfa8c54ca2e97ae69c742024bae5",
       "revision_inputs": [
         "crates/pid-bridge",
         "crates/pid-rerun",
@@ -130,7 +130,7 @@
       "feature_id": "bridge.crebain_sensor_execution",
       "feature": "Optional canonical CREBAIN sensor execution",
       "status": "tested",
-      "exact_revision": "local-sha256:d17aaec8935a19d3d6d80f85c78618bde830b85699dd94d7b1d27a7b8ebb1a1e",
+      "exact_revision": "local-sha256:9e27850852ace277fee8667fb31fd6ea94f00878ea8068d693b251db715617b0",
       "revision_inputs": [
         "crates/agent-bridge-python",
         "crates/pid-bridge",
@@ -180,7 +180,7 @@
       "feature_id": "bridge.engram_pairing",
       "feature": "Engram operator-paste startup-secret pairing",
       "status": "tested",
-      "exact_revision": "local-sha256:a3dcf6754ebe7abfdd17405d41139551c005ba69d8d986c490fef6d3f8f6149d",
+      "exact_revision": "local-sha256:eea8e24067abf030f062466227924d9e62ffc2c492183b2d96cb80178b53b3d4",
       "revision_inputs": [
         "crates/pid-sim",
         "integrations/engram",
@@ -218,7 +218,7 @@
       "feature_id": "capture.offline_vlda_harness",
       "feature": "Offline (V,L,D,A) artifact-to-run-log harness",
       "status": "tested",
-      "exact_revision": "local-sha256:031fcd4c153d1c46953cefcf592114c93af4dd05263269371f88160cc26b3e16",
+      "exact_revision": "local-sha256:6e4c6446be9f43806e8801ba79b0a815bf536e728ad633d277efe8bc65a5d160",
       "revision_inputs": [
         "crates/pid-sim",
         "pid-rs",
@@ -255,7 +255,7 @@
       "feature_id": "capture.safe_reference_adapter",
       "feature": "SAFE canonical-bundle reference adapter",
       "status": "tested",
-      "exact_revision": "local-sha256:fd5b6eb9fa4265cd4f308ef0f34c51f0e6fd53894f4564830660ce9a319b24dd",
+      "exact_revision": "local-sha256:320637e5fa5538e871313bd714210a7adc555061ec0d24a3373be446414b106a",
       "revision_inputs": [
         "experiments/safe_adapter",
         "tests/python/test_safe_adapter.py",
@@ -295,7 +295,7 @@
       "feature_id": "docs.capability_matrix",
       "feature": "Generated content-bound capability matrix",
       "status": "tested",
-      "exact_revision": "local-sha256:af0cd75196e285ec11a351fe3b19631b28908cff7ac37d66b595f189ff1dea58",
+      "exact_revision": "local-sha256:110d9ac763272170c705dc731f1de747c013b9d7701225ba5790350e31697068",
       "revision_inputs": [
         "protocols/capability_catalog_v1.json",
         "scripts/generate_capability_matrix.py",
@@ -306,7 +306,7 @@
       "evidence_artifacts": [
         {
           "path": "protocols/capability_catalog_v1.json",
-          "sha256": "12f61fb26f95663906227f5322876eaee479606dfb817d5d7f4854c61866ae78"
+          "sha256": "c1eb09011df895801a56548ff90e2f32b6cdbd209e761c9040e84aaad9ed6a84"
         },
         {
           "path": "scripts/generate_capability_matrix.py",
@@ -397,7 +397,7 @@
       "feature_id": "experiment.h1_common_preflight",
       "feature": "H1 pre-treatment lineage and diagnostic-noninterference preflight",
       "status": "tested",
-      "exact_revision": "local-sha256:031fcd4c153d1c46953cefcf592114c93af4dd05263269371f88160cc26b3e16",
+      "exact_revision": "local-sha256:6e4c6446be9f43806e8801ba79b0a815bf536e728ad633d277efe8bc65a5d160",
       "revision_inputs": [
         "crates/pid-sim",
         "pid-rs",
@@ -433,7 +433,7 @@
       "feature_id": "experiment.h1_protocol_a_reference",
       "feature": "Deterministic H1 Protocol-A scoring reference",
       "status": "tested",
-      "exact_revision": "local-sha256:031fcd4c153d1c46953cefcf592114c93af4dd05263269371f88160cc26b3e16",
+      "exact_revision": "local-sha256:6e4c6446be9f43806e8801ba79b0a815bf536e728ad633d277efe8bc65a5d160",
       "revision_inputs": [
         "crates/pid-sim",
         "pid-rs",
@@ -527,7 +527,7 @@
       "feature_id": "experiment.h2_reference",
       "feature": "Deterministic H2 fixed-horizon/IPCW/alarm arithmetic reference",
       "status": "tested",
-      "exact_revision": "local-sha256:031fcd4c153d1c46953cefcf592114c93af4dd05263269371f88160cc26b3e16",
+      "exact_revision": "local-sha256:6e4c6446be9f43806e8801ba79b0a815bf536e728ad633d277efe8bc65a5d160",
       "revision_inputs": [
         "crates/pid-sim",
         "pid-rs",
@@ -634,7 +634,7 @@
       "feature_id": "experiment.world_model_reference",
       "feature": "Native exact-fork world-model decision-contract reference",
       "status": "tested",
-      "exact_revision": "local-sha256:c6333198e910cc12fb230eaa7981d1e8314869f6463b51192bfc42926a154cba",
+      "exact_revision": "local-sha256:36e5c157b310120a4eba3e7d30acf36880a7b013cab5395a329d3a8e0b9bac39",
       "revision_inputs": [
         "crates/pid-sim/src/world_model.rs",
         "crates/pid-sim/src/bin/world_model_reference.rs",
@@ -849,7 +849,7 @@
       "feature_id": "observer.engram_managed_read_only",
       "feature": "Read-only Engram Host API 2 managed observer",
       "status": "tested",
-      "exact_revision": "local-sha256:39b9e75e17783eacbf32c78a02364f95ec2678572cb467ab8c137ff3cc010e4f",
+      "exact_revision": "local-sha256:8149617bf428e3a9e2178b9488daabcde6773333f88eec98ca094005e556c3af",
       "revision_inputs": [
         "crates/engram-managed-observer",
         "integrations/engram/managed-observer",
@@ -887,7 +887,7 @@
       "feature_id": "observer.ncp_fault_observatory",
       "feature": "Deterministic NCP wire-1.0 protocol-fault observatory",
       "status": "tested",
-      "exact_revision": "NCP@2819dae3b6338bb1df6d105ebb5b7433936a993d; local-sha256:24cda3f75f7638d3264adca4154173be95e66ea77d7b2844cbd0058e3efbb954",
+      "exact_revision": "NCP@2819dae3b6338bb1df6d105ebb5b7433936a993d; local-sha256:1df1a193ecf7b0ba64a4b0b60976b9626c2c0d04ec756ec782476556e30ee8b2",
       "revision_inputs": [
         "crates/ncp-observer",
         "pid-rs",
@@ -921,7 +921,7 @@
       "feature_id": "observer.ncp_read_only",
       "feature": "Read-only NCP wire-1.0 observer",
       "status": "tested",
-      "exact_revision": "NCP@2819dae3b6338bb1df6d105ebb5b7433936a993d; local-sha256:24cda3f75f7638d3264adca4154173be95e66ea77d7b2844cbd0058e3efbb954",
+      "exact_revision": "NCP@2819dae3b6338bb1df6d105ebb5b7433936a993d; local-sha256:1df1a193ecf7b0ba64a4b0b60976b9626c2c0d04ec756ec782476556e30ee8b2",
       "revision_inputs": [
         "crates/ncp-observer",
         "pid-rs",
@@ -931,7 +931,7 @@
       "evidence_artifacts": [
         {
           "path": "crates/ncp-observer/Cargo.lock",
-          "sha256": "22d3eccc1c8a2d77de03699ce3bd83067de05cd2a9d15c00ca8c1c03be7a553e"
+          "sha256": "df87578d3d3e3ceab0a6e5e0b7715318306ac91b6db0bf5faa5c59aa4da706db"
         },
         {
           "path": "crates/ncp-observer/pin_guard.rs",
@@ -963,7 +963,7 @@
       "feature_id": "pid.estimator_core",
       "feature": "Pinned pid-rs 0.9.0 post-tag review-source estimator core",
       "status": "tested",
-      "exact_revision": "pid-rs@796c11e70f009634b853dc4ada6f565563d82f51; local-sha256:991efd4f413060b26a2a85cede21c463f29a5fa907f599503cc069d7b76fb0e2",
+      "exact_revision": "pid-rs@796c11e70f009634b853dc4ada6f565563d82f51; local-sha256:b0e90f64e333c62ae1346df0ce22c0f285ce116248246af3b26b75669ac5a6e1",
       "revision_inputs": [
         "pid-rs",
         ".gitmodules",
@@ -1138,7 +1138,7 @@
       "feature_id": "replay.canonical_runlog",
       "feature": "Canonical run-log validation, replay, manifest, and sidecars",
       "status": "tested",
-      "exact_revision": "pid-rs@796c11e70f009634b853dc4ada6f565563d82f51; local-sha256:a0d7fdcfab8bae72b6f2757d18d362e52432d7ce911450e074d3aa573aa57cf0",
+      "exact_revision": "pid-rs@796c11e70f009634b853dc4ada6f565563d82f51; local-sha256:c2da1535992bb45e439e7c40a98898a441faf733a783197c99ccd69bbbdeab45",
       "revision_inputs": [
         "pid-rs",
         ".gitmodules",
@@ -1178,9 +1178,10 @@
       "feature_id": "sim.rapier_backend",
       "feature": "Rapier3D-f64 manipulation backend",
       "status": "tested",
-      "exact_revision": "rapier3d-f64@0.34.0#sha256:4351e821e5db9464a22d59f3e7903ab5759f7c1241bb82f042486494e5178ecf; local-sha256:6b9309117c3134f438da8f092e1ba1281b59fef485062ef426292260f01a6f03",
+      "exact_revision": "rapier3d-f64@0.34.0#sha256:4351e821e5db9464a22d59f3e7903ab5759f7c1241bb82f042486494e5178ecf; local-sha256:4c9c083d34170b170eb027f5f9183165399d59d933d000597655d5d40978a084",
       "revision_inputs": [
         "crates/pid-sim",
+        "crates/rstar-parry-compat",
         "Cargo.toml",
         "Cargo.lock",
         "justfile"
@@ -1197,7 +1198,7 @@
         },
         {
           "path": "README.md",
-          "sha256": "2d52226bc459b2819e015d7d7fef3c6c34555be8d286ebe1703e1c697395e431"
+          "sha256": "852fae5211d8cf5698ba38c496d7881830b531085d03600ce39edb3e61faa70b"
         }
       ],
       "known_limitations": "The scripted push-to-goal fixture is a deterministic software cross-check, not a real VLA policy/environment choice, external adapter, validated simulator, or physical repeatability study.",
@@ -1243,7 +1244,7 @@
       "feature_id": "viewer.rerun_adapter",
       "feature": "Run-log-to-Rerun validating adapter",
       "status": "tested",
-      "exact_revision": "re_log_encoding@0.34.1#sha256:8a5df35e1e32e783014827a362bf68fb97f9b122240ad731511207fb8fceec48; re_sdk@0.34.1#sha256:3e426edaa5b4aae7338893282b53e671afc02770601d054f4754bc42ec43ff29; re_sdk_types@0.34.1#sha256:dcbecb95e90d133d4721715412f24b333895f56373fe0ebce99ecdf0aa0b9bc2; local-sha256:8a73193387e7434148ea77dd5cdd0657828592ec98e6e140f5f1d565702ab4bc",
+      "exact_revision": "re_log_encoding@0.34.1#sha256:8a5df35e1e32e783014827a362bf68fb97f9b122240ad731511207fb8fceec48; re_sdk@0.34.1#sha256:3e426edaa5b4aae7338893282b53e671afc02770601d054f4754bc42ec43ff29; re_sdk_types@0.34.1#sha256:dcbecb95e90d133d4721715412f24b333895f56373fe0ebce99ecdf0aa0b9bc2; local-sha256:ceff78e695ab61f5bf2420af9659a8317ce30ca70fc457f9d357ba098fd0bdea",
       "revision_inputs": [
         "crates/pid-rerun",
         "crates/pid-sim",

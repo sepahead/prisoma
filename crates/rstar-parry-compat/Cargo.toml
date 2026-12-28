@@ -1,0 +1,18 @@
+# This private path package satisfies Parry's 0.13 range. The implementation
+# is the real registry 0.14.0 crate below, not a modified copy of 0.13.
+[package]
+name = "rstar"
+version = "0.13.2+prisoma.1"
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Private two-item rstar 0.14 adapter for the optional Parry f64 mesh index"
+publish = false
+
+[dependencies]
+spatial = { package = "rstar", version = "=0.14.0", default-features = false }
+
+[lints]
+workspace = true

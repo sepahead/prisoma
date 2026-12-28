@@ -102,6 +102,27 @@ def test_cargo_metadata_is_lockfile_constrained_and_resolves_all_features(
     ]
 
 
+def test_registry_dependency_with_a_workspace_namesake_keeps_its_notice(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    metadata = {
+        "packages": [
+            {"id": "path#bridge", "name": "bridge", "version": "1"},
+            {"id": "path#index", "name": "index", "version": "1"},
+            {"id": "registry#index", "name": "index", "version": "2", "license": "MIT"},
+        ],
+        "workspace_members": ["path#bridge", "path#index"],
+        "resolve": {
+            "nodes": [
+                {"id": "path#bridge", "deps": [{"pkg": "path#index"}]},
+                {"id": "path#index", "deps": [{"pkg": "registry#index"}]},
+            ]
+        },
+    }
+    monkeypatch.setattr(MODULE, "_cargo_metadata", lambda: metadata)
+    assert MODULE.rust_direct_dependencies() == [("index", "2", "MIT")]
+
+
 def test_maintenance_subprocess_has_output_and_time_budgets(tmp_path: Path) -> None:
     with pytest.raises(MODULE.NoticeGenerationError, match="aggregate 32-byte"):
         MODULE._run_bounded(

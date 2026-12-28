@@ -13,7 +13,9 @@ It then checks the causal chain from each world observation through the controll
 Only then does it write a new journal with a header, one record for each step, and a finish record, each chained to the one before by its digest.
 A separate verification checks a journal without the run.
 
-The package pins the NCP 2 Rust core, `sepahead-ncp-core` 2.0.0-rc.7, to one immutable Git revision of the public NCP repository.
+The package pins the NCP 2 Rust core, `sepahead-ncp-core` 2.0.0-rc.8, to [one Git revision](https://github.com/sepahead/NCP/commit/52716db0f7448b1caf7ddc1bb9ddd788d34f69a0).
+`--version` reports the verifier linked into this binary, not the producer of a recording.
+The recorded implementation name is not an SDK attestation.
 It replaces the NCP 1 local capture, `prisoma-ncp-local-capture`, whose three-producer local contract the Git history keeps.
 
 ## Build and run
@@ -21,9 +23,11 @@ It replaces the NCP 1 local capture, `prisoma-ncp-local-capture`, whose three-pr
 ```bash
 cargo build --locked --release --manifest-path crates/ncp-loop-capture/Cargo.toml
 just ncp-loop-capture-check
+uv run --no-sync pytest -q tests/python/test_ncp_loop_capture_sdk.py
 ```
 
 ```text
+prisoma-ncp-loop-capture --version
 prisoma-ncp-loop-capture import RUN_DIR JOURNAL [--max-bytes N]
 prisoma-ncp-loop-capture verify JOURNAL
 ```
@@ -36,8 +40,10 @@ Both exit with status 1 and a reason on standard error when a check fails.
 
 Every check completes before the journal exists:
 
-- Each transcript passes the NCP 2 transcript verifier (frame digests, sequence numbers, acknowledgements, and the hash chain) and holds one complete client session whose every request got an `ok` response. A transcript of version 2 must end with its end record; the capture also reads transcripts of version 1, from hosts of NCP 2 revision 2.
-- Each session opens the application and the contract identity that the manifest names: `crebain.body` for worlds and `crebain.controller` for controllers.
+- Each transcript passes NCP 2 verification and has exactly one complete client session. No two files can claim the same client session, even under different file names.
+- Each sent request has one immediate `ok` reply in the record. This loop profile excludes retries, additional openings, owner recordings and streams, even when the general NCP verifier accepts them.
+- Version 2 transcript files need the end record. Historical version 1 files contain NCP 2 frames, not NCP wire 1. These early recordings lack a file chain and can lack an opening nonce. They cannot establish distinct openings across restarts.
+- Both the `open` request and its reply name the expected application and manifest contract: `crebain.body` for worlds and `crebain.controller` for controllers.
 - Each controller answers steps 1 to N in order for its own drones and echoes each step, state digest, and drone list.
 - Each world step starts from the state digest of the world's previous observation.
 - Each controller request carries exactly that observation of its drones.
@@ -61,7 +67,9 @@ The first record holds the profile, the manifest, and the SHA-256 digest of each
 Each step record holds, for every world, the request and response identities, the source and resulting state digests, the intended and applied accelerations, the true positions, the observation, and the Kalman innovations, and, for every controller response, its identities, drones, and accelerations.
 The finish record holds the number of steps and each world's final state digest.
 
-`verify` checks every record digest, the chain, that the steps follow one another from 1, that the finish record ends the journal, and that every record has exactly the canonical encoding.
+`verify` checks the canonical encoding, record digests, chain, consecutive steps from 1 and final finish record.
+It checks each step for exactly one row per declared world and controller, and the finish for one row per world.
+Only `import` can check the source transcripts and causal links.
 
 ## Limits
 

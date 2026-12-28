@@ -20,7 +20,7 @@ use ncp::transcript::{read, verify, RECEIVED, SENT};
 use serde::Serialize;
 use serde_json::{json, Map, Value};
 use sha2::{Digest, Sha256};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::fmt;
 use std::fs::{File, OpenOptions};
 use std::io::{Read, Write};
@@ -134,6 +134,7 @@ fn exchanges(
     path: &Path,
     application: &str,
     contract: &str,
+    sessions: &mut BTreeSet<String>,
 ) -> Result<(Vec<Exchange>, String), CaptureError> {
     let name = path
         .file_name()
@@ -150,10 +151,13 @@ fn exchanges(
     let report = verify(path, None).map_err(|error| CaptureError(format!("{name}: {error}")))?;
     // A transcript of version 2 ends with an end record; version 1 has none.
     if !report.ok() || (report.version >= 2 && !report.closed) {
-        return fail(format!(
-            "{name}: the transcript does not verify: {:?}",
-            report.problems
-        ));
+        let reason = report
+            .problems
+            .first()
+            .or_else(|| report.sessions.iter().find_map(|s| s.problems.first()))
+            .or_else(|| report.streams.values().find_map(|s| s.problems.first()))
+            .map_or("incomplete file", String::as_str);
+        return fail(format!("{name}: the transcript does not verify: {reason}"));
     }
     let session = match report.sessions.as_slice() {
         [session] => session,
@@ -168,6 +172,16 @@ fn exchanges(
         return fail(format!(
             "{name}: session {} is not a complete client session",
             session.session
+        ));
+    }
+    // The generic verifier allows retries and late replies. The recorded loop
+    // profile needs exactly one request/response pair per admission.
+    if !report.streams.is_empty() || session.requests.checked_mul(2) != Some(report.records) {
+        return fail(format!("{name}: expected one exchange per admission"));
+    }
+    if !sessions.insert(session.session.clone()) {
+        return fail(format!(
+            "{name}: another transcript already uses this client session"
         ));
     }
     let mut list = Vec::new();
@@ -206,6 +220,8 @@ fn exchanges(
     if open.op() != "open"
         || open.body()["application"] != application
         || open.body()["contract"] != contract
+        || open.result()["application"] != application
+        || open.result()["contract"] != contract
     {
         return fail(format!(
             "{name}: the session does not open {application} with the contract of the manifest"
@@ -305,13 +321,14 @@ fn check_run(dir: &Path) -> Result<Run, CaptureError> {
         .as_array()
         .filter(|c| !c.is_empty())
         .ok_or_else(|| CaptureError("manifest controllers".into()))?;
-    let mut names = BTreeMap::new();
+    let mut sessions = BTreeSet::new();
+    let mut names = BTreeSet::new();
     let mut transcript = |row: &Value| -> Result<String, CaptureError> {
         let name = row["transcript"]
             .as_str()
             .filter(|n| safe_name(n))
             .ok_or_else(|| CaptureError("manifest transcript name".into()))?;
-        if names.insert(name.to_owned(), String::new()).is_some() {
+        if !names.insert(name.to_owned()) {
             return fail(format!("transcript {name} named twice"));
         }
         Ok(name.to_owned())
@@ -333,6 +350,7 @@ fn check_run(dir: &Path) -> Result<Run, CaptureError> {
             &dir.join(&name),
             CONTROLLER_APPLICATION,
             controller_contract,
+            &mut sessions,
         )?;
         digests.insert(name.clone(), digest);
         if list.len() as u64 != steps + 3 || list[1].op() != "prepare" {
@@ -382,7 +400,12 @@ fn check_run(dir: &Path) -> Result<Run, CaptureError> {
     for (w, row) in world_rows.iter().enumerate() {
         let name = transcript(row)?;
         let world_ids = strings(&row["drone_ids"], "world drone_ids")?;
-        let (list, digest) = exchanges(&dir.join(&name), BODY_APPLICATION, body_contract)?;
+        let (list, digest) = exchanges(
+            &dir.join(&name),
+            BODY_APPLICATION,
+            body_contract,
+            &mut sessions,
+        )?;
         digests.insert(name.clone(), digest);
         if list.len() as u64 != steps + 4 {
             return fail(format!(
@@ -620,7 +643,27 @@ pub fn import(run: &Path, journal: &Path, max_bytes: u64) -> Result<Report, Capt
     })
 }
 
-/// Check a journal: its record digests, their chain, the order of its records, and its finish.
+// A manifest count alone cannot show that every peer contributed. Each row names
+// its manifest index. The controller order can differ from manifest order.
+fn complete_roster(rows: &Value, role: &str, expected: usize) -> bool {
+    let Some(rows) = rows
+        .as_array()
+        .filter(|rows| expected > 0 && rows.len() == expected)
+    else {
+        return false;
+    };
+    let mut seen = vec![false; expected];
+    rows.iter().all(|row| {
+        row[role]
+            .as_u64()
+            .and_then(|n| usize::try_from(n).ok())
+            .and_then(|i| seen.get_mut(i))
+            .is_some_and(|used| !std::mem::replace(used, true))
+    })
+}
+
+/// Check a journal: its record digests, their chain, order, peer rosters and finish.
+/// This does not repeat the causal checks that require the source transcripts.
 pub fn verify_journal(path: &Path) -> Result<Report, CaptureError> {
     let mut file = OpenOptions::new()
         .read(true)
@@ -671,9 +714,21 @@ pub fn verify_journal(path: &Path) -> Result<Report, CaptureError> {
                     .as_array()
                     .map_or(0, Vec::len);
             }
-            (n, Some("step"), None) if n > 0 && data["tick_index"] == steps + 1 => steps += 1,
-            (n, Some("finish"), None) if n > 0 && data["completed_steps"] == steps => {
-                finished = Some(n)
+            (n, Some("step"), None) if n > 0 && data["tick_index"] == steps + 1 => {
+                if !complete_roster(&data["worlds"], "world", worlds)
+                    || !complete_roster(&data["controllers"], "controller", controllers)
+                {
+                    return fail(format!(
+                        "record {ordinal}: incomplete or duplicate peer roster"
+                    ));
+                }
+                steps += 1;
+            }
+            (_, Some("finish"), None) if steps > 0 && data["completed_steps"] == steps => {
+                if !complete_roster(&data["worlds"], "world", worlds) {
+                    return fail("incomplete or duplicate world roster at finish");
+                }
+                finished = Some(ordinal)
             }
             _ => return fail(format!("record {ordinal}: out of order")),
         }
@@ -690,4 +745,21 @@ pub fn verify_journal(path: &Path) -> Result<Report, CaptureError> {
         bytes: text.len() as u64,
         last_digest: previous.unwrap_or_default(),
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn journal_rosters_require_each_declared_index_once() {
+        let rows = json!([{"controller": 1}, {"controller": 0}]);
+        assert!(complete_roster(&rows, "controller", 2));
+        assert!(!complete_roster(&rows, "world", 2));
+        assert!(!complete_roster(&rows, "controller", 3));
+        for index in [json!(0), json!(2), json!(1.0), json!(null)] {
+            let repeated = json!([{"controller": 0}, {"controller": index}]);
+            assert!(!complete_roster(&repeated, "controller", 2));
+        }
+    }
 }

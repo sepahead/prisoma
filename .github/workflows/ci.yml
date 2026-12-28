@@ -114,7 +114,7 @@ jobs:
       # `ncp-observer` is intentionally NOT a default workspace member (it git-depends
       # on the published NCP SDK + Zenoh, kept off prisoma's critical path), so the
       # `--workspace` clippy above never compiles it. Compile it explicitly against the
-      # frozen NCP v0.8.0 tag. A different wire requires a separate consumer surface.
+      # pinned NCP wire 1.0 source. Its graph is distinct from NCP 2 loop capture.
       - name: Clippy (ncp-observer, NCP consumer — excluded from the workspace)
         run: cargo clippy --locked --manifest-path crates/ncp-observer/Cargo.toml --all-targets -- -D warnings
       - name: Clippy (Engram managed observer — excluded from the workspace)
@@ -639,14 +639,14 @@ jobs:
           "$install_dir/cargo-deny" --version
       # cargo-deny over the root workspace. ncp-observer and the pid-rs submodule are
       # workspace-excluded and are NOT scanned by this invocation.
-      # Fails closed on any deny-level finding (advisory, disallowed license, unknown git
-      # source, …) per ./deny.toml.
-      - name: cargo-deny (workspace)
-        run: cargo-deny --log-level warn --manifest-path ./Cargo.toml --locked --all-features check
+      # Run the unchanged policy first. Only a matching maintenance notice on the
+      # reviewed path permits a second run, scoped to one ID. Other errors fail.
+      - name: cargo-deny (workspace, including the optional viewer)
+        run: python3 -IBS scripts/check_maintenance.py viewer
       # ncp-observer is workspace-EXCLUDED (it pulls in NCP + Zenoh, deliberately off the
       # critical path) so it needs an explicit pass via --manifest-path. Same deny.toml.
       - name: cargo-deny (ncp-observer)
-        run: cargo-deny --log-level warn --manifest-path crates/ncp-observer/Cargo.toml --locked check
+        run: python3 -IBS scripts/check_maintenance.py observer
       - name: cargo-deny (Engram managed observer)
         run: cargo-deny --log-level warn --manifest-path crates/engram-managed-observer/Cargo.toml --locked check
       - name: cargo-deny (NCP 2 loop capture)

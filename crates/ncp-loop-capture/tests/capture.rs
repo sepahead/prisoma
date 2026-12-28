@@ -233,3 +233,132 @@ fn a_version_2_transcript_without_its_end_record_is_refused() {
     assert!(import(&run, &journal, MAX_CAPTURE_BYTES).is_err());
     assert!(!journal.exists(), "no journal for a refused run");
 }
+
+#[test]
+fn one_controller_recording_cannot_count_as_two_controllers() {
+    for alias in [false, true] {
+        let run = copy("loop-1x1-v2");
+        let path = run.join("manifest.json");
+        let mut manifest: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+        let mut duplicate = manifest["controllers"][0].clone();
+        if alias {
+            fs::copy(run.join("controller-0.ncpt"), run.join("alias.ncpt")).unwrap();
+            duplicate["transcript"] = "alias.ncpt".into();
+        }
+        manifest["controllers"]
+            .as_array_mut()
+            .unwrap()
+            .push(duplicate);
+        fs::write(&path, manifest.to_string()).unwrap();
+        refused(&run, "a repeated controller, even under another file name");
+    }
+}
+
+/// Re-record a copy, so each control tests the capture profile, not a damaged file.
+fn recorded_world(edit: impl FnOnce(&mut Vec<ncp::transcript::Record>)) -> PathBuf {
+    let run = copy("loop-1x1-v2");
+    let path = run.join("world-0.ncpt");
+    let mut records = ncp::transcript::read(&path).unwrap().records;
+    edit(&mut records);
+    fs::remove_file(&path).unwrap();
+    let tap = ncp::Tap::create(&path).unwrap();
+    for record in records {
+        tap.record(record.kind, &record.frame).unwrap();
+    }
+    tap.close().unwrap();
+    let report = ncp::transcript::verify(&path, None).unwrap();
+    assert!(report.ok() && report.sessions[0].complete, "{report:?}");
+    run
+}
+
+#[test]
+fn a_verified_owner_or_extra_client_record_is_not_a_loop_transcript() {
+    use ncp::transcript::{RECEIVED, SENT};
+    let run = recorded_world(|records| {
+        for record in records {
+            record.kind = if record.kind == RECEIVED {
+                SENT
+            } else {
+                RECEIVED
+            };
+        }
+    });
+    refused(&run, "owner recording");
+    let run = recorded_world(|records| records.insert(0, records[0].clone()));
+    refused(&run, "retried request");
+    let run = recorded_world(|records| {
+        let mut late = records[1].clone();
+        let mut response = ncp::frame::decode(late.frame, ncp::frame::MAX_BOUND)
+            .unwrap()
+            .message;
+        response["body"]["nonce"] = "f".repeat(32).into();
+        late.frame = ncp::frame::encode(&response, &[]).unwrap();
+        records.insert(2, late);
+    });
+    refused(&run, "late reply from another opening");
+}
+
+#[test]
+fn the_open_reply_must_agree_on_role_and_contract() {
+    use ncp::frame::{decode, encode, identity, MAX_BOUND};
+    for (field, value) in [
+        ("application", "crebain.controller".to_owned()),
+        ("contract", "0".repeat(64)),
+    ] {
+        let run = recorded_world(|records| {
+            // This world has no arrays. Preserve the chain after changing the open reply.
+            let mut previous = identity(&records[0].frame);
+            for (i, record) in records.iter_mut().enumerate().skip(1) {
+                let mut message = decode(record.frame.clone(), MAX_BOUND).unwrap().message;
+                if i == 1 {
+                    message["body"][field] = value.clone().into();
+                }
+                let link = if record.kind == ncp::transcript::SENT {
+                    "ack"
+                } else {
+                    "request"
+                };
+                message[link] = previous.into();
+                record.frame = encode(&message, &[]).unwrap();
+                previous = identity(&record.frame);
+            }
+        });
+        refused(&run, field);
+    }
+    let good = recorded_world(|_| {});
+    import(&good, &good.join("accepted.jsonl"), MAX_CAPTURE_BYTES).unwrap();
+}
+
+#[test]
+fn cli_identifies_the_linked_verifier_and_round_trips_a_run() {
+    use std::process::Command;
+    let cli = env!("CARGO_BIN_EXE_prisoma-ncp-loop-capture");
+    let version = Command::new(cli).arg("--version").output().unwrap();
+    assert!(version.status.success());
+    assert_eq!(
+        String::from_utf8(version.stdout).unwrap().trim(),
+        format!(
+            "prisoma-ncp-loop-capture {} (verifier {})",
+            env!("CARGO_PKG_VERSION"),
+            ncp::IMPLEMENTATION
+        )
+    );
+    let journal = scratch("cli").join("journal.jsonl");
+    let captured = Command::new(cli)
+        .arg("import")
+        .arg(fixture("loop-2x3-v2"))
+        .arg(&journal)
+        .output()
+        .unwrap();
+    assert!(captured.status.success(), "{captured:?}");
+    let checked = Command::new(cli)
+        .arg("verify")
+        .arg(&journal)
+        .output()
+        .unwrap();
+    assert!(checked.status.success(), "{checked:?}");
+    assert_eq!(captured.stdout, checked.stdout);
+    let report: Value = serde_json::from_slice(&checked.stdout).unwrap();
+    assert_eq!(report["controllers"], 3);
+    assert_eq!(report["steps"], 5);
+}

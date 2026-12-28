@@ -60,17 +60,12 @@ bug-bounty program.
 - `crates/ncp-observer` is an optional, read-only, workspace-excluded consumer.
   Its checked fixtures and fault observatory are not live security validation,
   authenticated producer evidence, EC1 evidence, or permission to deploy an
-  open NCP profile. Its pinned Zenoh 1.9 graph retains `lz4_flex` 0.10.0, which is
-  affected by the high-severity RUSTSEC-2026-0041 block-decompression information
-  disclosure. The checked dependency profile does not enable Zenoh's
-  `transport_compression`, so the affected `decompress_into` call is compiled out;
-  CI fails if that feature appears. The vulnerable package nevertheless remains in
-  the optional lock, so Prisoma makes no vulnerability-free or live-NCP security
-  claim and must replace the pin before that profile can be release-qualified. The
-  same graph also retains the unmaintained (not known vulnerable)
-  `rustls-pemfile` 2.2.0 because no compatible replacement exists. The observer graph also
-  retains the unmaintained `paste` 1.0.15 proc-macro through Zenoh. Rapier 0.34 removed `paste`
-  from the root graph. `deny.toml` records these temporary observer exceptions.
+  open NCP profile. The [observer lock](crates/ncp-observer/Cargo.lock) uses Zenoh 1.9.0
+  with the [pinned transport backport](https://github.com/sepahead/zenoh-transport-lz4-backport/commit/9045545b72a77602a87f40203cb614b48157b4bc)
+  and `lz4_flex` 0.11.6. CI also rejects `transport_compression`.
+  This selection applies only to this consumer. It does not patch Zenoh in other applications.
+  [The existing policy](deny.toml) lists `rustls-pemfile`, `paste` and `unsafe-libyaml` as maintenance exceptions.
+  No such dependency is necessary for the separate [NCP 2 capture](crates/ncp-loop-capture/README.md).
 - Run-log hashes and local ledgers provide integrity and reproducibility
   evidence within their stated threat model. They are not signatures, remote
   attestation, trusted timestamps, or proof of historical non-access.
@@ -84,6 +79,30 @@ The canonical limitations are in [LIMITATIONS.md](LIMITATIONS.md) and the
 implementation-specific threat boundaries are in `grandplan.md` sections 8 and
 16. A passing test or dependency scan establishes only the behavior that test
 or scan covers.
+
+## Dependency maintenance
+
+The following two maintenance notices remain open. They are not vulnerability exceptions.
+
+| Component | Reviewed dependency | Removal condition |
+| --- | --- | --- |
+| Rerun 0.34.1 viewer, via Arrow 58.3.0 | [chrono 0.4.46](https://rustsec.org/advisories/RUSTSEC-2026-0543) | Replace or upgrade the viewer when the graph no longer requires chrono. |
+| Optional NCP wire 1.0 observer, via `uhlc` 0.8.2 and `zenoh-util` 1.9.0 | [humantime 2.4.0](https://rustsec.org/advisories/RUSTSEC-2026-0542) | Remove the review when the observer no longer needs this library. |
+
+The [maintenance gate](scripts/check_maintenance.py) binds the reverse dependency paths, sources, features and versions from locked Cargo metadata.
+It checks that neither library is part of the default application build.
+It first runs the unchanged policy. The only permitted error is the specified maintenance notice on its own graph.
+It prints the notice and repeats all checks with one temporary, scoped policy change.
+A different path, a different version, another error or a missing notice stops the check.
+Review the graph again instead of copying a new digest.
+The [other three checks](CONTRIBUTING.md#required-checks) do not use this exception.
+
+The optional physics build uses a [private compatibility crate](crates/rstar-parry-compat/src/lib.rs).
+Parry 0.29 asks for rstar 0.13, which requires heapless 0.8.
+The bridge exposes only `Point` and `RTree` from the published rstar 0.14.0 with heapless 0.9.4.
+It supports Parry’s three-dimensional `f64` index, not arbitrary implementations of the previous scalar trait.
+The [test](crates/rstar-parry-compat/src/lib.rs) checks insertions and nearest neighbours against a linear scan.
+Remove the bridge when Parry accepts the maintained index directly.
 
 ## Response and release handling
 

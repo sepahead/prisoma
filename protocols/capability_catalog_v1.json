@@ -846,6 +846,7 @@
       "status": "tested",
       "revision_inputs": [
         "crates/pid-sim",
+        "crates/rstar-parry-compat",
         "Cargo.toml",
         "Cargo.lock"
       ],

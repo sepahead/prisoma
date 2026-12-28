@@ -22,9 +22,10 @@ See `THIRD_PARTY_NOTICES.md` for the curated overview and release checklist.
 | `re_log_encoding` | 0.34.1 | MIT OR Apache-2.0 |
 | `re_sdk` | 0.34.1 | MIT OR Apache-2.0 |
 | `re_sdk_types` | 0.34.1 | MIT OR Apache-2.0 |
+| `rstar` | 0.14.0 | MIT OR Apache-2.0 |
 | `same-file` | 1.0.6 | Unlicense/MIT |
-| `serde` | 1.0.228 | MIT OR Apache-2.0 |
-| `serde_json` | 1.0.150 | MIT OR Apache-2.0 |
+| `serde` | 1.0.230 | MIT OR Apache-2.0 |
+| `serde_json` | 1.0.157 | MIT OR Apache-2.0 |
 | `sha1` | 0.11.0 | MIT OR Apache-2.0 |
 | `sha2` | 0.11.0 | MIT OR Apache-2.0 |
 | `tempfile` | 3.27.0 | MIT OR Apache-2.0 |
