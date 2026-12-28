@@ -563,11 +563,24 @@ jobs:
           fetch-depth: 0
       - name: Install Rust 1.93.0
         run: |
+          set -euo pipefail
+          umask 077
+          # Observe the actual pinned tools, not image-provided rustup proxies.
+          install_root="$(mktemp -d "$RUNNER_TEMP/prisoma-rust.XXXXXX")"
+          RUSTUP_HOME="$(cd "$install_root" && pwd -P)"
+          export RUSTUP_HOME
           rustup toolchain install 1.93.0 --profile minimal --no-self-update
-          rustup default 1.93.0
+          bin="$RUSTUP_HOME/toolchains/1.93.0-aarch64-apple-darwin/bin"
+          export PATH="$bin:$PATH"
+          for tool in cargo rustc; do
+            test "$(command -v "$tool")" = "$bin/$tool"
+            test "$(rustup which --toolchain 1.93.0 "$tool")" = "$bin/$tool"
+          done
+          cargo --version | grep -F 'cargo 1.93.0 '
           rustc --version | grep -F 'rustc 1.93.0 '
           test "$(rustc -vV | sed -n 's/^host: //p')" = "aarch64-apple-darwin"
           test "$(uname -m)" = "arm64"
+          printf '%s\n' "$bin" >> "$GITHUB_PATH"
       - name: Fetch the locked observer dependency closure
         run: cargo fetch --locked --manifest-path crates/engram-managed-observer/Cargo.toml
       - name: Build and verify the observed arm64 release
