@@ -381,7 +381,7 @@
   "record_type": "candidate_live_task_lens_ledger",
   "release_version": "0.9.0",
   "schema_version": "prisoma.release-candidate/0.1.0",
-  "source_state_sha256": "859bacd1e3c11df98a0a814f47c685ed375ae5462b903d250d9aabce08249158",
+  "source_state_sha256": "32cb122d1af30af74e1a0bd2144fe5e27ad93085e9adeedb70120703e1cc06ab",
   "status_contract": {
     "closure_rule": "Terminal states are reserved for a successor schema that binds every typed task obligation to authenticated evidence; schema 0.1 records only open, in-progress, blocked, and wave-rework state",
     "lens_statuses": [

@@ -340,7 +340,7 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "77daa586aa696a88261d9fb00864bc9943ffcd7c",
+        "git_blob_id": "a6a06ad4e44f253fecc3c08f78fc392fab204f88",
         "independent_reviewer": null,
         "language": "YAML",
         "line_count": 838,
@@ -351,20 +351,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": true,
-        "sha256": "c66aa5d89a06b686290d55e6c2080355b0b2fb2d5af3fcd53308b0f39ae85724",
+        "sha256": "622f5a28a4a960c89e357000b3b00b12732a34bb3175776b2e8748c901c48a19",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "77daa586aa696a88261d9fb00864bc9943ffcd7c"
+        "oid": "a6a06ad4e44f253fecc3c08f78fc392fab204f88"
       },
       "index": {
-        "bytes": 58198,
-        "content_sha256": "c66aa5d89a06b686290d55e6c2080355b0b2fb2d5af3fcd53308b0f39ae85724",
+        "bytes": 58184,
+        "content_sha256": "622f5a28a4a960c89e357000b3b00b12732a34bb3175776b2e8748c901c48a19",
         "mode": "100644",
-        "oid": "77daa586aa696a88261d9fb00864bc9943ffcd7c"
+        "oid": "a6a06ad4e44f253fecc3c08f78fc392fab204f88"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -375,14 +375,14 @@
       },
       "path": ".github/workflows/ci.yml",
       "working_tree": {
-        "bytes": 58198,
+        "bytes": 58184,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
         "line_count": 838,
         "link_target": null,
         "mode": "100644",
-        "sha256": "c66aa5d89a06b686290d55e6c2080355b0b2fb2d5af3fcd53308b0f39ae85724"
+        "sha256": "622f5a28a4a960c89e357000b3b00b12732a34bb3175776b2e8748c901c48a19"
       },
       "worktree_state": "unchanged"
     },
@@ -725,10 +725,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "c21248203ccd96f667157fa800f8cf44f343b5d8",
+        "git_blob_id": "d340f5d0b92bb1ec7a055f19b548b3ae80888291",
         "independent_reviewer": null,
         "language": "Markdown",
-        "line_count": 299,
+        "line_count": 301,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "AGENTS.md",
         "public_surface": false,
@@ -736,20 +736,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "15aa9e68bc820da31d00f12294fb10da09b867b08a9864008f114624d1f8be4a",
+        "sha256": "55e6a819cb2cd2bcd22f95fb1cf091290fddb45b8455bb04084b94200e09cbdc",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "c21248203ccd96f667157fa800f8cf44f343b5d8"
+        "oid": "d340f5d0b92bb1ec7a055f19b548b3ae80888291"
       },
       "index": {
-        "bytes": 19358,
-        "content_sha256": "15aa9e68bc820da31d00f12294fb10da09b867b08a9864008f114624d1f8be4a",
+        "bytes": 19648,
+        "content_sha256": "55e6a819cb2cd2bcd22f95fb1cf091290fddb45b8455bb04084b94200e09cbdc",
         "mode": "100644",
-        "oid": "c21248203ccd96f667157fa800f8cf44f343b5d8"
+        "oid": "d340f5d0b92bb1ec7a055f19b548b3ae80888291"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -760,14 +760,14 @@
       },
       "path": "AGENTS.md",
       "working_tree": {
-        "bytes": 19358,
+        "bytes": 19648,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 299,
+        "line_count": 301,
         "link_target": null,
         "mode": "100644",
-        "sha256": "15aa9e68bc820da31d00f12294fb10da09b867b08a9864008f114624d1f8be4a"
+        "sha256": "55e6a819cb2cd2bcd22f95fb1cf091290fddb45b8455bb04084b94200e09cbdc"
       },
       "worktree_state": "unchanged"
     },
@@ -835,10 +835,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "6132a4f05894292c3e741eb81d819695d44b14fb",
+        "git_blob_id": "ddd3c582005a8da7ee4391f44b351ecc1ee380e3",
         "independent_reviewer": null,
         "language": "Markdown",
-        "line_count": 1491,
+        "line_count": 1504,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "CHANGELOG.md",
         "public_surface": true,
@@ -846,20 +846,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "d2516abe44b3c7c1fdf5f8e7a2929e0f39609a5e04547a8737221b97787e5316",
+        "sha256": "3fe37142ed387c172d1d933ec5d9c0dd932a588aba67bf4ebcaab426b5e4eb3e",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "6132a4f05894292c3e741eb81d819695d44b14fb"
+        "oid": "ddd3c582005a8da7ee4391f44b351ecc1ee380e3"
       },
       "index": {
-        "bytes": 137001,
-        "content_sha256": "d2516abe44b3c7c1fdf5f8e7a2929e0f39609a5e04547a8737221b97787e5316",
+        "bytes": 137976,
+        "content_sha256": "3fe37142ed387c172d1d933ec5d9c0dd932a588aba67bf4ebcaab426b5e4eb3e",
         "mode": "100644",
-        "oid": "6132a4f05894292c3e741eb81d819695d44b14fb"
+        "oid": "ddd3c582005a8da7ee4391f44b351ecc1ee380e3"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -870,14 +870,14 @@
       },
       "path": "CHANGELOG.md",
       "working_tree": {
-        "bytes": 137001,
+        "bytes": 137976,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 1491,
+        "line_count": 1504,
         "link_target": null,
         "mode": "100644",
-        "sha256": "d2516abe44b3c7c1fdf5f8e7a2929e0f39609a5e04547a8737221b97787e5316"
+        "sha256": "3fe37142ed387c172d1d933ec5d9c0dd932a588aba67bf4ebcaab426b5e4eb3e"
       },
       "worktree_state": "unchanged"
     },
@@ -1055,10 +1055,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "7c882664eec82f4fa567155e94b9078c7106d4bf",
+        "git_blob_id": "77bf668823474e2ec1041ecb86fd1dfc0549e899",
         "independent_reviewer": null,
         "language": "Markdown",
-        "line_count": 147,
+        "line_count": 150,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "CONTRIBUTING.md",
         "public_surface": false,
@@ -1066,20 +1066,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "0b6bc4d8a8813cf1ab1df434e56dd56407835d0c8ff286edffe54b87f615c0d1",
+        "sha256": "e77354688b9ced0ce627be99f60ed5fd994867166cce941d44c3c5ba36a9c140",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "7c882664eec82f4fa567155e94b9078c7106d4bf"
+        "oid": "77bf668823474e2ec1041ecb86fd1dfc0549e899"
       },
       "index": {
-        "bytes": 7491,
-        "content_sha256": "0b6bc4d8a8813cf1ab1df434e56dd56407835d0c8ff286edffe54b87f615c0d1",
+        "bytes": 7951,
+        "content_sha256": "e77354688b9ced0ce627be99f60ed5fd994867166cce941d44c3c5ba36a9c140",
         "mode": "100644",
-        "oid": "7c882664eec82f4fa567155e94b9078c7106d4bf"
+        "oid": "77bf668823474e2ec1041ecb86fd1dfc0549e899"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -1090,14 +1090,14 @@
       },
       "path": "CONTRIBUTING.md",
       "working_tree": {
-        "bytes": 7491,
+        "bytes": 7951,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 147,
+        "line_count": 150,
         "link_target": null,
         "mode": "100644",
-        "sha256": "0b6bc4d8a8813cf1ab1df434e56dd56407835d0c8ff286edffe54b87f615c0d1"
+        "sha256": "e77354688b9ced0ce627be99f60ed5fd994867166cce941d44c3c5ba36a9c140"
       },
       "worktree_state": "unchanged"
     },
@@ -1110,10 +1110,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "4ff4691b8c00ff1489e28fcc879abad06e8d0eb2",
+        "git_blob_id": "8acc0fc3935a9b7c3a362b6616c2b1aeba12235c",
         "independent_reviewer": null,
         "language": "TOML",
-        "line_count": 4153,
+        "line_count": 4172,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "Cargo.lock",
         "public_surface": false,
@@ -1121,20 +1121,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": true,
-        "sha256": "4c4d7f876321b3aae626e4652c7d6db5805e7bc74cd863b643eb739cbc37aee6",
+        "sha256": "a3928574064e065d77eb079aeb0e7b51b58d24c66b2fb34187ea019e699a8a15",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "4ff4691b8c00ff1489e28fcc879abad06e8d0eb2"
+        "oid": "8acc0fc3935a9b7c3a362b6616c2b1aeba12235c"
       },
       "index": {
-        "bytes": 100052,
-        "content_sha256": "4c4d7f876321b3aae626e4652c7d6db5805e7bc74cd863b643eb739cbc37aee6",
+        "bytes": 100654,
+        "content_sha256": "a3928574064e065d77eb079aeb0e7b51b58d24c66b2fb34187ea019e699a8a15",
         "mode": "100644",
-        "oid": "4ff4691b8c00ff1489e28fcc879abad06e8d0eb2"
+        "oid": "8acc0fc3935a9b7c3a362b6616c2b1aeba12235c"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -1145,14 +1145,14 @@
       },
       "path": "Cargo.lock",
       "working_tree": {
-        "bytes": 100052,
+        "bytes": 100654,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 4153,
+        "line_count": 4172,
         "link_target": null,
         "mode": "100644",
-        "sha256": "4c4d7f876321b3aae626e4652c7d6db5805e7bc74cd863b643eb739cbc37aee6"
+        "sha256": "a3928574064e065d77eb079aeb0e7b51b58d24c66b2fb34187ea019e699a8a15"
       },
       "worktree_state": "unchanged"
     },
@@ -1165,10 +1165,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "1de0b24b1ae0c0f9e27c21c08b6d9f47fedf5fcd",
+        "git_blob_id": "926f3ae0cbbdc61696380b9ac02ad9b1817423f5",
         "independent_reviewer": null,
         "language": "TOML",
-        "line_count": 37,
+        "line_count": 44,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "Cargo.toml",
         "public_surface": true,
@@ -1176,20 +1176,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": true,
-        "sha256": "f6f8196c0037061543be42b1f967aeb7fd61882803c470bf9ae357feda28990c",
+        "sha256": "714d144f788b9276fb94a1d7c70e9a6884090f99a42083ba2aeaa72d49ef8256",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "1de0b24b1ae0c0f9e27c21c08b6d9f47fedf5fcd"
+        "oid": "926f3ae0cbbdc61696380b9ac02ad9b1817423f5"
       },
       "index": {
-        "bytes": 1964,
-        "content_sha256": "f6f8196c0037061543be42b1f967aeb7fd61882803c470bf9ae357feda28990c",
+        "bytes": 2296,
+        "content_sha256": "714d144f788b9276fb94a1d7c70e9a6884090f99a42083ba2aeaa72d49ef8256",
         "mode": "100644",
-        "oid": "1de0b24b1ae0c0f9e27c21c08b6d9f47fedf5fcd"
+        "oid": "926f3ae0cbbdc61696380b9ac02ad9b1817423f5"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -1200,14 +1200,14 @@
       },
       "path": "Cargo.toml",
       "working_tree": {
-        "bytes": 1964,
+        "bytes": 2296,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 37,
+        "line_count": 44,
         "link_target": null,
         "mode": "100644",
-        "sha256": "f6f8196c0037061543be42b1f967aeb7fd61882803c470bf9ae357feda28990c"
+        "sha256": "714d144f788b9276fb94a1d7c70e9a6884090f99a42083ba2aeaa72d49ef8256"
       },
       "worktree_state": "unchanged"
     },
@@ -1715,10 +1715,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "efc2e627d9cdcb09b1d96d839a307114bbddf866",
+        "git_blob_id": "3b1158d020325a28eb14ae205db650a720ad3f5f",
         "independent_reviewer": null,
         "language": "Markdown",
-        "line_count": 276,
+        "line_count": 281,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "README.md",
         "public_surface": true,
@@ -1726,20 +1726,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "c620a4596ed5e129c8465b0879e41d7edeb2043a969ce8f80d46def28be22369",
+        "sha256": "4bab36701c49aed20cd90c13d372da3afd961f805026d06cf906b17bc3adac82",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "efc2e627d9cdcb09b1d96d839a307114bbddf866"
+        "oid": "3b1158d020325a28eb14ae205db650a720ad3f5f"
       },
       "index": {
-        "bytes": 17981,
-        "content_sha256": "c620a4596ed5e129c8465b0879e41d7edeb2043a969ce8f80d46def28be22369",
+        "bytes": 18487,
+        "content_sha256": "4bab36701c49aed20cd90c13d372da3afd961f805026d06cf906b17bc3adac82",
         "mode": "100644",
-        "oid": "efc2e627d9cdcb09b1d96d839a307114bbddf866"
+        "oid": "3b1158d020325a28eb14ae205db650a720ad3f5f"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -1750,14 +1750,14 @@
       },
       "path": "README.md",
       "working_tree": {
-        "bytes": 17981,
+        "bytes": 18487,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 276,
+        "line_count": 281,
         "link_target": null,
         "mode": "100644",
-        "sha256": "c620a4596ed5e129c8465b0879e41d7edeb2043a969ce8f80d46def28be22369"
+        "sha256": "4bab36701c49aed20cd90c13d372da3afd961f805026d06cf906b17bc3adac82"
       },
       "worktree_state": "unchanged"
     },
@@ -1880,10 +1880,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "c7f5ab3d81f864bd0b47fd5c2bd256d87ed04728",
+        "git_blob_id": "67370c871c4379d05cc699862ec0516bf0fe4378",
         "independent_reviewer": null,
         "language": "Markdown",
-        "line_count": 95,
+        "line_count": 114,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "SECURITY.md",
         "public_surface": true,
@@ -1891,20 +1891,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": true,
-        "sha256": "79e5cfc01449f10ede8adbcf4e3bf7cfd5941aabe39c551c202aa3745c2a7f4b",
+        "sha256": "548f9a64f3052131866cb682a8e1aac569ca9b4cc064093086fc372073de1152",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "c7f5ab3d81f864bd0b47fd5c2bd256d87ed04728"
+        "oid": "67370c871c4379d05cc699862ec0516bf0fe4378"
       },
       "index": {
-        "bytes": 5947,
-        "content_sha256": "79e5cfc01449f10ede8adbcf4e3bf7cfd5941aabe39c551c202aa3745c2a7f4b",
+        "bytes": 7466,
+        "content_sha256": "548f9a64f3052131866cb682a8e1aac569ca9b4cc064093086fc372073de1152",
         "mode": "100644",
-        "oid": "c7f5ab3d81f864bd0b47fd5c2bd256d87ed04728"
+        "oid": "67370c871c4379d05cc699862ec0516bf0fe4378"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -1915,14 +1915,14 @@
       },
       "path": "SECURITY.md",
       "working_tree": {
-        "bytes": 5947,
+        "bytes": 7466,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 95,
+        "line_count": 114,
         "link_target": null,
         "mode": "100644",
-        "sha256": "79e5cfc01449f10ede8adbcf4e3bf7cfd5941aabe39c551c202aa3745c2a7f4b"
+        "sha256": "548f9a64f3052131866cb682a8e1aac569ca9b4cc064093086fc372073de1152"
       },
       "worktree_state": "unchanged"
     },
@@ -1990,10 +1990,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": true,
-        "git_blob_id": "0c71ffe275b83cf3738cb327a299bc82127ec865",
+        "git_blob_id": "aa9ec62f953c5824aac75b98d3bf21de0cbca841",
         "independent_reviewer": null,
         "language": "Markdown",
-        "line_count": 50,
+        "line_count": 51,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "THIRD_PARTY_NOTICES.generated.md",
         "public_surface": false,
@@ -2001,20 +2001,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "2ff45e9a457ef1dc6997ac3975e7ee0ad4ce301366fe1020f98adabe820996ef",
+        "sha256": "02498ebaede815cf9762f8a45d4702cd25294323a5896cbbd6a02c12e5dd84a3",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "0c71ffe275b83cf3738cb327a299bc82127ec865"
+        "oid": "aa9ec62f953c5824aac75b98d3bf21de0cbca841"
       },
       "index": {
-        "bytes": 1802,
-        "content_sha256": "2ff45e9a457ef1dc6997ac3975e7ee0ad4ce301366fe1020f98adabe820996ef",
+        "bytes": 1843,
+        "content_sha256": "02498ebaede815cf9762f8a45d4702cd25294323a5896cbbd6a02c12e5dd84a3",
         "mode": "100644",
-        "oid": "0c71ffe275b83cf3738cb327a299bc82127ec865"
+        "oid": "aa9ec62f953c5824aac75b98d3bf21de0cbca841"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -2025,14 +2025,14 @@
       },
       "path": "THIRD_PARTY_NOTICES.generated.md",
       "working_tree": {
-        "bytes": 1802,
+        "bytes": 1843,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 50,
+        "line_count": 51,
         "link_target": null,
         "mode": "100644",
-        "sha256": "2ff45e9a457ef1dc6997ac3975e7ee0ad4ce301366fe1020f98adabe820996ef"
+        "sha256": "02498ebaede815cf9762f8a45d4702cd25294323a5896cbbd6a02c12e5dd84a3"
       },
       "worktree_state": "unchanged"
     },
@@ -2155,10 +2155,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "de1c3a4af30b3be8fe7f7f9142d7a5652e492124",
+        "git_blob_id": "06cb46f9c62cdeb89d8f55f42aa08f3ae410723a",
         "independent_reviewer": null,
         "language": "JSON",
-        "line_count": 152,
+        "line_count": 164,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "agent-index.json",
         "public_surface": false,
@@ -2166,20 +2166,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "341da7b4bdf443a14002f0ffd0e4737576e146e630cd696d92c2c5b392edb965",
+        "sha256": "62c39de792952a52f42e3835cb5259d2b884942cb0dc37c7d9b6c15ffa4b2460",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "de1c3a4af30b3be8fe7f7f9142d7a5652e492124"
+        "oid": "06cb46f9c62cdeb89d8f55f42aa08f3ae410723a"
       },
       "index": {
-        "bytes": 4662,
-        "content_sha256": "341da7b4bdf443a14002f0ffd0e4737576e146e630cd696d92c2c5b392edb965",
+        "bytes": 5341,
+        "content_sha256": "62c39de792952a52f42e3835cb5259d2b884942cb0dc37c7d9b6c15ffa4b2460",
         "mode": "100644",
-        "oid": "de1c3a4af30b3be8fe7f7f9142d7a5652e492124"
+        "oid": "06cb46f9c62cdeb89d8f55f42aa08f3ae410723a"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -2190,14 +2190,14 @@
       },
       "path": "agent-index.json",
       "working_tree": {
-        "bytes": 4662,
+        "bytes": 5341,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 152,
+        "line_count": 164,
         "link_target": null,
         "mode": "100644",
-        "sha256": "341da7b4bdf443a14002f0ffd0e4737576e146e630cd696d92c2c5b392edb965"
+        "sha256": "62c39de792952a52f42e3835cb5259d2b884942cb0dc37c7d9b6c15ffa4b2460"
       },
       "worktree_state": "unchanged"
     },
@@ -4905,7 +4905,7 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "0fc1110e16170c6cb5390e65efe10bdb29970208",
+        "git_blob_id": "7b89cce21a50602cbc988bffe8cc729429e04cfe",
         "independent_reviewer": null,
         "language": "TOML",
         "line_count": 382,
@@ -4916,20 +4916,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": true,
-        "sha256": "0bf6676f3bbce4f5d1c59a1b4c5bca865830b9896c7546fa5598392b1a7475e8",
+        "sha256": "53b2258cbfcbf1978c8136c4ecf5d6af86f0e358543aa96554d6e690fe2feea5",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "0fc1110e16170c6cb5390e65efe10bdb29970208"
+        "oid": "7b89cce21a50602cbc988bffe8cc729429e04cfe"
       },
       "index": {
         "bytes": 9550,
-        "content_sha256": "0bf6676f3bbce4f5d1c59a1b4c5bca865830b9896c7546fa5598392b1a7475e8",
+        "content_sha256": "53b2258cbfcbf1978c8136c4ecf5d6af86f0e358543aa96554d6e690fe2feea5",
         "mode": "100644",
-        "oid": "0fc1110e16170c6cb5390e65efe10bdb29970208"
+        "oid": "7b89cce21a50602cbc988bffe8cc729429e04cfe"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -4947,7 +4947,7 @@
         "line_count": 382,
         "link_target": null,
         "mode": "100644",
-        "sha256": "0bf6676f3bbce4f5d1c59a1b4c5bca865830b9896c7546fa5598392b1a7475e8"
+        "sha256": "53b2258cbfcbf1978c8136c4ecf5d6af86f0e358543aa96554d6e690fe2feea5"
       },
       "worktree_state": "unchanged"
     },
@@ -5125,7 +5125,7 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "fec7ec6c90828dce7182834c39018f0c8b4574a1",
+        "git_blob_id": "647fbdddd1913adb1378efd71c242b7066c74fcd",
         "independent_reviewer": null,
         "language": "TOML",
         "line_count": 245,
@@ -5136,20 +5136,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "08f8208fadb67dae7be9368d82798329f16c26780c4fe738d4d21c5c6c75f57f",
+        "sha256": "f1aac147781f326eddbac4a5a5492b0896bb87d2724d7549e089dfa51e071574",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "fec7ec6c90828dce7182834c39018f0c8b4574a1"
+        "oid": "647fbdddd1913adb1378efd71c242b7066c74fcd"
       },
       "index": {
         "bytes": 6272,
-        "content_sha256": "08f8208fadb67dae7be9368d82798329f16c26780c4fe738d4d21c5c6c75f57f",
+        "content_sha256": "f1aac147781f326eddbac4a5a5492b0896bb87d2724d7549e089dfa51e071574",
         "mode": "100644",
-        "oid": "fec7ec6c90828dce7182834c39018f0c8b4574a1"
+        "oid": "647fbdddd1913adb1378efd71c242b7066c74fcd"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -5167,7 +5167,7 @@
         "line_count": 245,
         "link_target": null,
         "mode": "100644",
-        "sha256": "08f8208fadb67dae7be9368d82798329f16c26780c4fe738d4d21c5c6c75f57f"
+        "sha256": "f1aac147781f326eddbac4a5a5492b0896bb87d2724d7549e089dfa51e071574"
       },
       "worktree_state": "unchanged"
     },
@@ -5565,7 +5565,7 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "cb794abf2f648914388e568ef246b9e298a5c59c",
+        "git_blob_id": "0ab91bc7588219e0376cb7c081e1699c8bd4aff0",
         "independent_reviewer": null,
         "language": "TOML",
         "line_count": 246,
@@ -5576,20 +5576,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "2b9cae40fdf9f6b21d2f40ae2598827f8fe53ecef4f80f490ed2b96e43cb57fc",
+        "sha256": "bedfabaab7232fb999a48b639754ce2d90875d1893427da5df7643da609f26aa",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "cb794abf2f648914388e568ef246b9e298a5c59c"
+        "oid": "0ab91bc7588219e0376cb7c081e1699c8bd4aff0"
       },
       "index": {
         "bytes": 6279,
-        "content_sha256": "2b9cae40fdf9f6b21d2f40ae2598827f8fe53ecef4f80f490ed2b96e43cb57fc",
+        "content_sha256": "bedfabaab7232fb999a48b639754ce2d90875d1893427da5df7643da609f26aa",
         "mode": "100644",
-        "oid": "cb794abf2f648914388e568ef246b9e298a5c59c"
+        "oid": "0ab91bc7588219e0376cb7c081e1699c8bd4aff0"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -5607,7 +5607,7 @@
         "line_count": 246,
         "link_target": null,
         "mode": "100644",
-        "sha256": "2b9cae40fdf9f6b21d2f40ae2598827f8fe53ecef4f80f490ed2b96e43cb57fc"
+        "sha256": "bedfabaab7232fb999a48b639754ce2d90875d1893427da5df7643da609f26aa"
       },
       "worktree_state": "unchanged"
     },
@@ -5620,7 +5620,7 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "0c06e7a17de8db458d26c4d08b34df280218e224",
+        "git_blob_id": "b323c3fa7c5f289efc9fe44f3b2c6288d62035bc",
         "independent_reviewer": null,
         "language": "TOML",
         "line_count": 26,
@@ -5631,20 +5631,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "ba0484b1e0f4b9c2f19065c6c40f4c1ab0cd8ad51bfa9da7c9f4c11b1ad4b765",
+        "sha256": "fcaebb1c4522947ca41836ec0890ea7b30f429f2ca02b369a11c0e6c9f3663a0",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "0c06e7a17de8db458d26c4d08b34df280218e224"
+        "oid": "b323c3fa7c5f289efc9fe44f3b2c6288d62035bc"
       },
       "index": {
         "bytes": 753,
-        "content_sha256": "ba0484b1e0f4b9c2f19065c6c40f4c1ab0cd8ad51bfa9da7c9f4c11b1ad4b765",
+        "content_sha256": "fcaebb1c4522947ca41836ec0890ea7b30f429f2ca02b369a11c0e6c9f3663a0",
         "mode": "100644",
-        "oid": "0c06e7a17de8db458d26c4d08b34df280218e224"
+        "oid": "b323c3fa7c5f289efc9fe44f3b2c6288d62035bc"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -5662,7 +5662,7 @@
         "line_count": 26,
         "link_target": null,
         "mode": "100644",
-        "sha256": "ba0484b1e0f4b9c2f19065c6c40f4c1ab0cd8ad51bfa9da7c9f4c11b1ad4b765"
+        "sha256": "fcaebb1c4522947ca41836ec0890ea7b30f429f2ca02b369a11c0e6c9f3663a0"
       },
       "worktree_state": "unchanged"
     },
@@ -5675,10 +5675,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "d8cb83d06fee0af4915bbda94d5b3348e5105e00",
+        "git_blob_id": "beadefe3a6f11cd6e937a4bb95755d481c9637aa",
         "independent_reviewer": null,
         "language": "Markdown",
-        "line_count": 70,
+        "line_count": 78,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "crates/ncp-loop-capture/README.md",
         "public_surface": false,
@@ -5686,20 +5686,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "dfecca1df239cb150fe061f18b7ef0935202d5b0371c03dc7adf3ff24822a479",
+        "sha256": "ba1fa5776d155391b39543b9a31b9aa28b58d145ea2564c6bf56ff6ca8a36209",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "d8cb83d06fee0af4915bbda94d5b3348e5105e00"
+        "oid": "beadefe3a6f11cd6e937a4bb95755d481c9637aa"
       },
       "index": {
-        "bytes": 4956,
-        "content_sha256": "dfecca1df239cb150fe061f18b7ef0935202d5b0371c03dc7adf3ff24822a479",
+        "bytes": 5632,
+        "content_sha256": "ba1fa5776d155391b39543b9a31b9aa28b58d145ea2564c6bf56ff6ca8a36209",
         "mode": "100644",
-        "oid": "d8cb83d06fee0af4915bbda94d5b3348e5105e00"
+        "oid": "beadefe3a6f11cd6e937a4bb95755d481c9637aa"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -5710,14 +5710,14 @@
       },
       "path": "crates/ncp-loop-capture/README.md",
       "working_tree": {
-        "bytes": 4956,
+        "bytes": 5632,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 70,
+        "line_count": 78,
         "link_target": null,
         "mode": "100644",
-        "sha256": "dfecca1df239cb150fe061f18b7ef0935202d5b0371c03dc7adf3ff24822a479"
+        "sha256": "ba1fa5776d155391b39543b9a31b9aa28b58d145ea2564c6bf56ff6ca8a36209"
       },
       "worktree_state": "unchanged"
     },
@@ -5730,10 +5730,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "11b6d0ecd8bc90baaf459e90c95d435a2777cfac",
+        "git_blob_id": "e38a64b921846f655fdba88324369f6961aab02b",
         "independent_reviewer": null,
         "language": "Rust",
-        "line_count": 693,
+        "line_count": 765,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "crates/ncp-loop-capture/src/lib.rs",
         "public_surface": true,
@@ -5741,20 +5741,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "dea3f3d480ad1dafce93184961c715db8bae1cdc9f7a2e02dba2c0e767d5037d",
+        "sha256": "fe481bfc0e3110ce122d1bd3bbc8f8ad298584669f840fb1810cb6863ec4ffbf",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "11b6d0ecd8bc90baaf459e90c95d435a2777cfac"
+        "oid": "e38a64b921846f655fdba88324369f6961aab02b"
       },
       "index": {
-        "bytes": 27859,
-        "content_sha256": "dea3f3d480ad1dafce93184961c715db8bae1cdc9f7a2e02dba2c0e767d5037d",
+        "bytes": 30739,
+        "content_sha256": "fe481bfc0e3110ce122d1bd3bbc8f8ad298584669f840fb1810cb6863ec4ffbf",
         "mode": "100644",
-        "oid": "11b6d0ecd8bc90baaf459e90c95d435a2777cfac"
+        "oid": "e38a64b921846f655fdba88324369f6961aab02b"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -5765,14 +5765,14 @@
       },
       "path": "crates/ncp-loop-capture/src/lib.rs",
       "working_tree": {
-        "bytes": 27859,
+        "bytes": 30739,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 693,
+        "line_count": 765,
         "link_target": null,
         "mode": "100644",
-        "sha256": "dea3f3d480ad1dafce93184961c715db8bae1cdc9f7a2e02dba2c0e767d5037d"
+        "sha256": "fe481bfc0e3110ce122d1bd3bbc8f8ad298584669f840fb1810cb6863ec4ffbf"
       },
       "worktree_state": "unchanged"
     },
@@ -5785,10 +5785,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "0bf37676d5b133caccb6b2b157bfc0b2318f626b",
+        "git_blob_id": "06970148e0b9f5c4d79fb1ee585847c1a023bd77",
         "independent_reviewer": null,
         "language": "Rust",
-        "line_count": 40,
+        "line_count": 49,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "crates/ncp-loop-capture/src/main.rs",
         "public_surface": true,
@@ -5796,20 +5796,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "4ec4727bd3a6bc6eecda6ab2e97b10d7f3fec11ab7ac90b6fa8145bf9f5b80c4",
+        "sha256": "286fb0ae3aeda532b5788c2bbb05fe81ad0dec23df44baf97f1cf36cc2344dca",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "0bf37676d5b133caccb6b2b157bfc0b2318f626b"
+        "oid": "06970148e0b9f5c4d79fb1ee585847c1a023bd77"
       },
       "index": {
-        "bytes": 1573,
-        "content_sha256": "4ec4727bd3a6bc6eecda6ab2e97b10d7f3fec11ab7ac90b6fa8145bf9f5b80c4",
+        "bytes": 1876,
+        "content_sha256": "286fb0ae3aeda532b5788c2bbb05fe81ad0dec23df44baf97f1cf36cc2344dca",
         "mode": "100644",
-        "oid": "0bf37676d5b133caccb6b2b157bfc0b2318f626b"
+        "oid": "06970148e0b9f5c4d79fb1ee585847c1a023bd77"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -5820,14 +5820,14 @@
       },
       "path": "crates/ncp-loop-capture/src/main.rs",
       "working_tree": {
-        "bytes": 1573,
+        "bytes": 1876,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 40,
+        "line_count": 49,
         "link_target": null,
         "mode": "100644",
-        "sha256": "4ec4727bd3a6bc6eecda6ab2e97b10d7f3fec11ab7ac90b6fa8145bf9f5b80c4"
+        "sha256": "286fb0ae3aeda532b5788c2bbb05fe81ad0dec23df44baf97f1cf36cc2344dca"
       },
       "worktree_state": "unchanged"
     },
@@ -5840,10 +5840,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "f870ecbd6d44feb74a29945d62fa54bcb7236473",
+        "git_blob_id": "4a815cd3fed1e41f42db075fa6316425fc4e57a1",
         "independent_reviewer": null,
         "language": "Rust",
-        "line_count": 235,
+        "line_count": 364,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "crates/ncp-loop-capture/tests/capture.rs",
         "public_surface": false,
@@ -5851,20 +5851,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "25a03e49822f6f7e8480309a1680d0453c664b7a3c40ddd87e29f598f9b7e285",
+        "sha256": "f1a7bb68ad683cc7607b63d372af673cd08d20f05a7ff4c795b29b5abd847895",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "f870ecbd6d44feb74a29945d62fa54bcb7236473"
+        "oid": "4a815cd3fed1e41f42db075fa6316425fc4e57a1"
       },
       "index": {
-        "bytes": 8295,
-        "content_sha256": "25a03e49822f6f7e8480309a1680d0453c664b7a3c40ddd87e29f598f9b7e285",
+        "bytes": 13097,
+        "content_sha256": "f1a7bb68ad683cc7607b63d372af673cd08d20f05a7ff4c795b29b5abd847895",
         "mode": "100644",
-        "oid": "f870ecbd6d44feb74a29945d62fa54bcb7236473"
+        "oid": "4a815cd3fed1e41f42db075fa6316425fc4e57a1"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -5875,14 +5875,14 @@
       },
       "path": "crates/ncp-loop-capture/tests/capture.rs",
       "working_tree": {
-        "bytes": 8295,
+        "bytes": 13097,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 235,
+        "line_count": 364,
         "link_target": null,
         "mode": "100644",
-        "sha256": "25a03e49822f6f7e8480309a1680d0453c664b7a3c40ddd87e29f598f9b7e285"
+        "sha256": "f1a7bb68ad683cc7607b63d372af673cd08d20f05a7ff4c795b29b5abd847895"
       },
       "worktree_state": "unchanged"
     },
@@ -6885,10 +6885,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "1fdc369f1c2ec4cda12732f27e029881db50f5a7",
+        "git_blob_id": "fa6985da8a4bc87ea5f32273c28c58352d4a0680",
         "independent_reviewer": null,
         "language": "TOML",
-        "line_count": 3802,
+        "line_count": 3813,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "crates/ncp-observer/Cargo.lock",
         "public_surface": false,
@@ -6896,20 +6896,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": true,
-        "sha256": "1c7aa6ca51e1b676719d22c43c34819d1dc058d46ab6e7bd119a81f7ff1b84c8",
+        "sha256": "1bec8c5a17307dae4816633e6fbd5d260abe292d92f76fbc8842375127a8c30c",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "1fdc369f1c2ec4cda12732f27e029881db50f5a7"
+        "oid": "fa6985da8a4bc87ea5f32273c28c58352d4a0680"
       },
       "index": {
-        "bytes": 94640,
-        "content_sha256": "1c7aa6ca51e1b676719d22c43c34819d1dc058d46ab6e7bd119a81f7ff1b84c8",
+        "bytes": 94890,
+        "content_sha256": "1bec8c5a17307dae4816633e6fbd5d260abe292d92f76fbc8842375127a8c30c",
         "mode": "100644",
-        "oid": "1fdc369f1c2ec4cda12732f27e029881db50f5a7"
+        "oid": "fa6985da8a4bc87ea5f32273c28c58352d4a0680"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -6920,14 +6920,14 @@
       },
       "path": "crates/ncp-observer/Cargo.lock",
       "working_tree": {
-        "bytes": 94640,
+        "bytes": 94890,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 3802,
+        "line_count": 3813,
         "link_target": null,
         "mode": "100644",
-        "sha256": "1c7aa6ca51e1b676719d22c43c34819d1dc058d46ab6e7bd119a81f7ff1b84c8"
+        "sha256": "1bec8c5a17307dae4816633e6fbd5d260abe292d92f76fbc8842375127a8c30c"
       },
       "worktree_state": "unchanged"
     },
@@ -11553,6 +11553,116 @@
     },
     {
       "file_review": {
+        "category": "rust_and_estimator_source",
+        "completed_at": null,
+        "decision": "OPEN_NOT_REVIEWED",
+        "defects": [],
+        "disposition": "OPEN_NOT_REVIEWED",
+        "evidence": [],
+        "generated": false,
+        "git_blob_id": "6e3b840892b7f7717e64b193ff23fb73b231dbf6",
+        "independent_reviewer": null,
+        "language": "TOML",
+        "line_count": 18,
+        "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
+        "path": "crates/rstar-parry-compat/Cargo.toml",
+        "public_surface": false,
+        "requirements": [],
+        "reviewer": null,
+        "science_critical": false,
+        "security_critical": false,
+        "sha256": "7a170e30aaa9b7d1ac0f867d47df1cee97c767b145cbb21bf182e939597c127d",
+        "tests": [],
+        "updated_at": null
+      },
+      "head": {
+        "mode": "100644",
+        "object_type": "blob",
+        "oid": "6e3b840892b7f7717e64b193ff23fb73b231dbf6"
+      },
+      "index": {
+        "bytes": 563,
+        "content_sha256": "7a170e30aaa9b7d1ac0f867d47df1cee97c767b145cbb21bf182e939597c127d",
+        "mode": "100644",
+        "oid": "6e3b840892b7f7717e64b193ff23fb73b231dbf6"
+      },
+      "index_state": "unchanged",
+      "inventory_origin": {
+        "gitlink_commit": null,
+        "gitlink_path": null,
+        "gitlink_tree": null,
+        "kind": "parent_repository"
+      },
+      "path": "crates/rstar-parry-compat/Cargo.toml",
+      "working_tree": {
+        "bytes": 563,
+        "gitlink_head": null,
+        "gitlink_status_sha256": null,
+        "kind": "regular",
+        "line_count": 18,
+        "link_target": null,
+        "mode": "100644",
+        "sha256": "7a170e30aaa9b7d1ac0f867d47df1cee97c767b145cbb21bf182e939597c127d"
+      },
+      "worktree_state": "unchanged"
+    },
+    {
+      "file_review": {
+        "category": "rust_and_estimator_source",
+        "completed_at": null,
+        "decision": "OPEN_NOT_REVIEWED",
+        "defects": [],
+        "disposition": "OPEN_NOT_REVIEWED",
+        "evidence": [],
+        "generated": false,
+        "git_blob_id": "aa1e58fc9bac133fe287b6e8f8bfebff3d3acca8",
+        "independent_reviewer": null,
+        "language": "Rust",
+        "line_count": 69,
+        "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
+        "path": "crates/rstar-parry-compat/src/lib.rs",
+        "public_surface": true,
+        "requirements": [],
+        "reviewer": null,
+        "science_critical": false,
+        "security_critical": false,
+        "sha256": "ef1a904e3ccb75632204cfd07466285418a8c436dacae257cb2777818bdfcb0f",
+        "tests": [],
+        "updated_at": null
+      },
+      "head": {
+        "mode": "100644",
+        "object_type": "blob",
+        "oid": "aa1e58fc9bac133fe287b6e8f8bfebff3d3acca8"
+      },
+      "index": {
+        "bytes": 2029,
+        "content_sha256": "ef1a904e3ccb75632204cfd07466285418a8c436dacae257cb2777818bdfcb0f",
+        "mode": "100644",
+        "oid": "aa1e58fc9bac133fe287b6e8f8bfebff3d3acca8"
+      },
+      "index_state": "unchanged",
+      "inventory_origin": {
+        "gitlink_commit": null,
+        "gitlink_path": null,
+        "gitlink_tree": null,
+        "kind": "parent_repository"
+      },
+      "path": "crates/rstar-parry-compat/src/lib.rs",
+      "working_tree": {
+        "bytes": 2029,
+        "gitlink_head": null,
+        "gitlink_status_sha256": null,
+        "kind": "regular",
+        "line_count": 69,
+        "link_target": null,
+        "mode": "100644",
+        "sha256": "ef1a904e3ccb75632204cfd07466285418a8c436dacae257cb2777818bdfcb0f"
+      },
+      "worktree_state": "unchanged"
+    },
+    {
+      "file_review": {
         "category": "repository_configuration_or_asset",
         "completed_at": null,
         "decision": "OPEN_NOT_REVIEWED",
@@ -11670,7 +11780,7 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": true,
-        "git_blob_id": "93786d908ab4fa1627aa1d65ee49baf346ae4cf7",
+        "git_blob_id": "25c162dcf168473204f3ff432983c450a1a317a2",
         "independent_reviewer": null,
         "language": "Markdown",
         "line_count": 46,
@@ -11681,20 +11791,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "420f49ed8f0a370d678f95139a2a09253c8307566069f79c5af9a8118d746ce1",
+        "sha256": "eaacbee7808ce0973613d1b6003c6ed042a11df4956c8fef002d15785cb21e62",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "93786d908ab4fa1627aa1d65ee49baf346ae4cf7"
+        "oid": "25c162dcf168473204f3ff432983c450a1a317a2"
       },
       "index": {
         "bytes": 37508,
-        "content_sha256": "420f49ed8f0a370d678f95139a2a09253c8307566069f79c5af9a8118d746ce1",
+        "content_sha256": "eaacbee7808ce0973613d1b6003c6ed042a11df4956c8fef002d15785cb21e62",
         "mode": "100644",
-        "oid": "93786d908ab4fa1627aa1d65ee49baf346ae4cf7"
+        "oid": "25c162dcf168473204f3ff432983c450a1a317a2"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -11712,7 +11822,7 @@
         "line_count": 46,
         "link_target": null,
         "mode": "100644",
-        "sha256": "420f49ed8f0a370d678f95139a2a09253c8307566069f79c5af9a8118d746ce1"
+        "sha256": "eaacbee7808ce0973613d1b6003c6ed042a11df4956c8fef002d15785cb21e62"
       },
       "worktree_state": "unchanged"
     },
@@ -35265,10 +35375,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "18da596d5b33e5fffc90a03c64e23638615fed52",
+        "git_blob_id": "f5e4b89e7867977ecc90ccbbd43ed10fd1b2fd5b",
         "independent_reviewer": null,
         "language": "JSON",
-        "line_count": 947,
+        "line_count": 948,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "protocols/capability_catalog_v1.json",
         "public_surface": true,
@@ -35276,20 +35386,20 @@
         "reviewer": null,
         "science_critical": true,
         "security_critical": false,
-        "sha256": "572bc098f11f3f26c00449fe510d779e9554bf295dda78403ab570e50f36ad88",
+        "sha256": "07907fac50f6b7db5590fd717240ef35a91e8a7e1adfd46b88834aff4891face",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "18da596d5b33e5fffc90a03c64e23638615fed52"
+        "oid": "f5e4b89e7867977ecc90ccbbd43ed10fd1b2fd5b"
       },
       "index": {
-        "bytes": 45532,
-        "content_sha256": "572bc098f11f3f26c00449fe510d779e9554bf295dda78403ab570e50f36ad88",
+        "bytes": 45569,
+        "content_sha256": "07907fac50f6b7db5590fd717240ef35a91e8a7e1adfd46b88834aff4891face",
         "mode": "100644",
-        "oid": "18da596d5b33e5fffc90a03c64e23638615fed52"
+        "oid": "f5e4b89e7867977ecc90ccbbd43ed10fd1b2fd5b"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -35300,14 +35410,14 @@
       },
       "path": "protocols/capability_catalog_v1.json",
       "working_tree": {
-        "bytes": 45532,
+        "bytes": 45569,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 947,
+        "line_count": 948,
         "link_target": null,
         "mode": "100644",
-        "sha256": "572bc098f11f3f26c00449fe510d779e9554bf295dda78403ab570e50f36ad88"
+        "sha256": "07907fac50f6b7db5590fd717240ef35a91e8a7e1adfd46b88834aff4891face"
       },
       "worktree_state": "unchanged"
     },
@@ -35320,10 +35430,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": true,
-        "git_blob_id": "63a4ff5290cb7d94340f5bb811202b881c57ab36",
+        "git_blob_id": "5fcd303315a7a02f74abf54d2f50ea5ff2975fdf",
         "independent_reviewer": null,
         "language": "JSON",
-        "line_count": 1316,
+        "line_count": 1317,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "protocols/capability_matrix_current_v1.json",
         "public_surface": true,
@@ -35331,20 +35441,20 @@
         "reviewer": null,
         "science_critical": true,
         "security_critical": false,
-        "sha256": "801a55b1d060785372a87998c1fc1512e5a4eeebad95217b9258a3f4ef490fb6",
+        "sha256": "6f3b85ba40e714ca83722822e163fd4c82e29bd2d6485dfe71eb74d7e9bb7dfb",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "63a4ff5290cb7d94340f5bb811202b881c57ab36"
+        "oid": "5fcd303315a7a02f74abf54d2f50ea5ff2975fdf"
       },
       "index": {
-        "bytes": 62110,
-        "content_sha256": "801a55b1d060785372a87998c1fc1512e5a4eeebad95217b9258a3f4ef490fb6",
+        "bytes": 62147,
+        "content_sha256": "6f3b85ba40e714ca83722822e163fd4c82e29bd2d6485dfe71eb74d7e9bb7dfb",
         "mode": "100644",
-        "oid": "63a4ff5290cb7d94340f5bb811202b881c57ab36"
+        "oid": "5fcd303315a7a02f74abf54d2f50ea5ff2975fdf"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -35355,14 +35465,14 @@
       },
       "path": "protocols/capability_matrix_current_v1.json",
       "working_tree": {
-        "bytes": 62110,
+        "bytes": 62147,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 1316,
+        "line_count": 1317,
         "link_target": null,
         "mode": "100644",
-        "sha256": "801a55b1d060785372a87998c1fc1512e5a4eeebad95217b9258a3f4ef490fb6"
+        "sha256": "6f3b85ba40e714ca83722822e163fd4c82e29bd2d6485dfe71eb74d7e9bb7dfb"
       },
       "worktree_state": "unchanged"
     },
@@ -37245,6 +37355,61 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
+        "git_blob_id": "3ed5406ef09435ae6aefe0bee7614f48d5890ec6",
+        "independent_reviewer": null,
+        "language": "Python",
+        "line_count": 264,
+        "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
+        "path": "scripts/check_maintenance.py",
+        "public_surface": false,
+        "requirements": [],
+        "reviewer": null,
+        "science_critical": false,
+        "security_critical": true,
+        "sha256": "1e3b487d22618c2c1b73e553cd5fc6d66599af1f0160a85537c912111fe01dea",
+        "tests": [],
+        "updated_at": null
+      },
+      "head": {
+        "mode": "100644",
+        "object_type": "blob",
+        "oid": "3ed5406ef09435ae6aefe0bee7614f48d5890ec6"
+      },
+      "index": {
+        "bytes": 8244,
+        "content_sha256": "1e3b487d22618c2c1b73e553cd5fc6d66599af1f0160a85537c912111fe01dea",
+        "mode": "100644",
+        "oid": "3ed5406ef09435ae6aefe0bee7614f48d5890ec6"
+      },
+      "index_state": "unchanged",
+      "inventory_origin": {
+        "gitlink_commit": null,
+        "gitlink_path": null,
+        "gitlink_tree": null,
+        "kind": "parent_repository"
+      },
+      "path": "scripts/check_maintenance.py",
+      "working_tree": {
+        "bytes": 8244,
+        "gitlink_head": null,
+        "gitlink_status_sha256": null,
+        "kind": "regular",
+        "line_count": 264,
+        "link_target": null,
+        "mode": "100644",
+        "sha256": "1e3b487d22618c2c1b73e553cd5fc6d66599af1f0160a85537c912111fe01dea"
+      },
+      "worktree_state": "unchanged"
+    },
+    {
+      "file_review": {
+        "category": "governance_and_build_script",
+        "completed_at": null,
+        "decision": "OPEN_NOT_REVIEWED",
+        "defects": [],
+        "disposition": "OPEN_NOT_REVIEWED",
+        "evidence": [],
+        "generated": false,
         "git_blob_id": "bd428c3d28312e4e8d99eb45b00228d02470fcfa",
         "independent_reviewer": null,
         "language": "Python",
@@ -37465,10 +37630,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "b2da3f91db0a14209f9f1cfd4ca4c68052df6f16",
+        "git_blob_id": "1d568d5319ef9e084c442a36795a039a003c8a58",
         "independent_reviewer": null,
         "language": "Python",
-        "line_count": 585,
+        "line_count": 586,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "scripts/generate_third_party_notices.py",
         "public_surface": false,
@@ -37476,20 +37641,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": true,
-        "sha256": "82812a1e4c1c637fbd5c7795fe0681772bbb4811c121ccbce654f0e89e57c8e2",
+        "sha256": "26cc9a2ce21fbb4a2b114fcdf482e29fe3a4eb4431edcce3008273f690a80a16",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "b2da3f91db0a14209f9f1cfd4ca4c68052df6f16"
+        "oid": "1d568d5319ef9e084c442a36795a039a003c8a58"
       },
       "index": {
-        "bytes": 21378,
-        "content_sha256": "82812a1e4c1c637fbd5c7795fe0681772bbb4811c121ccbce654f0e89e57c8e2",
+        "bytes": 21454,
+        "content_sha256": "26cc9a2ce21fbb4a2b114fcdf482e29fe3a4eb4431edcce3008273f690a80a16",
         "mode": "100644",
-        "oid": "b2da3f91db0a14209f9f1cfd4ca4c68052df6f16"
+        "oid": "1d568d5319ef9e084c442a36795a039a003c8a58"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -37500,14 +37665,14 @@
       },
       "path": "scripts/generate_third_party_notices.py",
       "working_tree": {
-        "bytes": 21378,
+        "bytes": 21454,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 585,
+        "line_count": 586,
         "link_target": null,
         "mode": "100644",
-        "sha256": "82812a1e4c1c637fbd5c7795fe0681772bbb4811c121ccbce654f0e89e57c8e2"
+        "sha256": "26cc9a2ce21fbb4a2b114fcdf482e29fe3a4eb4431edcce3008273f690a80a16"
       },
       "worktree_state": "unchanged"
     },
@@ -38620,6 +38785,61 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
+        "git_blob_id": "e661d4776ebd931f022c4cb8efa4dd4f231440e5",
+        "independent_reviewer": null,
+        "language": "Python",
+        "line_count": 170,
+        "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
+        "path": "tests/python/test_maintenance.py",
+        "public_surface": false,
+        "requirements": [],
+        "reviewer": null,
+        "science_critical": false,
+        "security_critical": false,
+        "sha256": "57540510c01b68ffdbf2ad61738806233490cd6e5ec59fd653f1f7d1da2e43cf",
+        "tests": [],
+        "updated_at": null
+      },
+      "head": {
+        "mode": "100644",
+        "object_type": "blob",
+        "oid": "e661d4776ebd931f022c4cb8efa4dd4f231440e5"
+      },
+      "index": {
+        "bytes": 5292,
+        "content_sha256": "57540510c01b68ffdbf2ad61738806233490cd6e5ec59fd653f1f7d1da2e43cf",
+        "mode": "100644",
+        "oid": "e661d4776ebd931f022c4cb8efa4dd4f231440e5"
+      },
+      "index_state": "unchanged",
+      "inventory_origin": {
+        "gitlink_commit": null,
+        "gitlink_path": null,
+        "gitlink_tree": null,
+        "kind": "parent_repository"
+      },
+      "path": "tests/python/test_maintenance.py",
+      "working_tree": {
+        "bytes": 5292,
+        "gitlink_head": null,
+        "gitlink_status_sha256": null,
+        "kind": "regular",
+        "line_count": 170,
+        "link_target": null,
+        "mode": "100644",
+        "sha256": "57540510c01b68ffdbf2ad61738806233490cd6e5ec59fd653f1f7d1da2e43cf"
+      },
+      "worktree_state": "unchanged"
+    },
+    {
+      "file_review": {
+        "category": "test_source",
+        "completed_at": null,
+        "decision": "OPEN_NOT_REVIEWED",
+        "defects": [],
+        "disposition": "OPEN_NOT_REVIEWED",
+        "evidence": [],
+        "generated": false,
         "git_blob_id": "dc24c57da23a7beae45342ebef34ec8b6299e825",
         "independent_reviewer": null,
         "language": "Python",
@@ -38663,6 +38883,61 @@
         "link_target": null,
         "mode": "100644",
         "sha256": "dbd5a00c5f6ef9ae0a447d9c8144a89201a945f7506f399ee0efc781d36dc3b9"
+      },
+      "worktree_state": "unchanged"
+    },
+    {
+      "file_review": {
+        "category": "test_source",
+        "completed_at": null,
+        "decision": "OPEN_NOT_REVIEWED",
+        "defects": [],
+        "disposition": "OPEN_NOT_REVIEWED",
+        "evidence": [],
+        "generated": false,
+        "git_blob_id": "e8f026351ef1182b307eac9b7f62066ec1e694dc",
+        "independent_reviewer": null,
+        "language": "Python",
+        "line_count": 67,
+        "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
+        "path": "tests/python/test_ncp_loop_capture_sdk.py",
+        "public_surface": false,
+        "requirements": [],
+        "reviewer": null,
+        "science_critical": false,
+        "security_critical": false,
+        "sha256": "1bffe3ddba3846004375ec5fdf342adbbeedc9ecd994af5da807f6a67f3f4d73",
+        "tests": [],
+        "updated_at": null
+      },
+      "head": {
+        "mode": "100644",
+        "object_type": "blob",
+        "oid": "e8f026351ef1182b307eac9b7f62066ec1e694dc"
+      },
+      "index": {
+        "bytes": 2469,
+        "content_sha256": "1bffe3ddba3846004375ec5fdf342adbbeedc9ecd994af5da807f6a67f3f4d73",
+        "mode": "100644",
+        "oid": "e8f026351ef1182b307eac9b7f62066ec1e694dc"
+      },
+      "index_state": "unchanged",
+      "inventory_origin": {
+        "gitlink_commit": null,
+        "gitlink_path": null,
+        "gitlink_tree": null,
+        "kind": "parent_repository"
+      },
+      "path": "tests/python/test_ncp_loop_capture_sdk.py",
+      "working_tree": {
+        "bytes": 2469,
+        "gitlink_head": null,
+        "gitlink_status_sha256": null,
+        "kind": "regular",
+        "line_count": 67,
+        "link_target": null,
+        "mode": "100644",
+        "sha256": "1bffe3ddba3846004375ec5fdf342adbbeedc9ecd994af5da807f6a67f3f4d73"
       },
       "worktree_state": "unchanged"
     },
@@ -39115,10 +39390,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "b671cc20ccb046fb822aa4c9e1386a3c7a7d0767",
+        "git_blob_id": "faf7cbcf08189c4eef9b4d6fd10f4cedd2b743a9",
         "independent_reviewer": null,
         "language": "Python",
-        "line_count": 247,
+        "line_count": 268,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": "tests/python/test_third_party_notices.py",
         "public_surface": false,
@@ -39126,20 +39401,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": false,
-        "sha256": "cf18936cb96af37981e800863dde79c4e6545a7be93f025e143b408f1418ec64",
+        "sha256": "7ec6ec25cad11b37297ba073be6504d8c9e4450655ce2d9df5de2c5be4750775",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "b671cc20ccb046fb822aa4c9e1386a3c7a7d0767"
+        "oid": "faf7cbcf08189c4eef9b4d6fd10f4cedd2b743a9"
       },
       "index": {
-        "bytes": 8226,
-        "content_sha256": "cf18936cb96af37981e800863dde79c4e6545a7be93f025e143b408f1418ec64",
+        "bytes": 9047,
+        "content_sha256": "7ec6ec25cad11b37297ba073be6504d8c9e4450655ce2d9df5de2c5be4750775",
         "mode": "100644",
-        "oid": "b671cc20ccb046fb822aa4c9e1386a3c7a7d0767"
+        "oid": "faf7cbcf08189c4eef9b4d6fd10f4cedd2b743a9"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -39150,14 +39425,14 @@
       },
       "path": "tests/python/test_third_party_notices.py",
       "working_tree": {
-        "bytes": 8226,
+        "bytes": 9047,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 247,
+        "line_count": 268,
         "link_target": null,
         "mode": "100644",
-        "sha256": "cf18936cb96af37981e800863dde79c4e6545a7be93f025e143b408f1418ec64"
+        "sha256": "7ec6ec25cad11b37297ba073be6504d8c9e4450655ce2d9df5de2c5be4750775"
       },
       "worktree_state": "unchanged"
     },
@@ -39418,12 +39693,12 @@
   "repository": "https://github.com/sepahead/prisoma",
   "schema_version": "prisoma.release-candidate/0.1.0",
   "source": {
-    "candidate_state_sha256": "859bacd1e3c11df98a0a814f47c685ed375ae5462b903d250d9aabce08249158",
+    "candidate_state_sha256": "32cb122d1af30af74e1a0bd2144fe5e27ad93085e9adeedb70120703e1cc06ab",
     "clean": true,
     "explicit_source_arguments_required": true,
-    "head_commit": "562c387cec8c672fb55e706dd96c63127e8df48a",
-    "head_tree": "4852b722adb0dadf5073855b13ebc91715902440",
-    "index_entries_sha256": "a6b211a1221bbc0827c9bad7ef55401a919a0c44a93609237f26b784cc80de7f",
+    "head_commit": "1c17022f0223039945e70905a276ae9ba7db170c",
+    "head_tree": "8d06381e425c77e5cdef4e92bf90af87526635af",
+    "index_entries_sha256": "b20c95ee8338cd514bd162368ea1dd23d4f192da83f40ec5f966058864e5c054",
     "recursive_gitlinks": [
       {
         "commit": "796c11e70f009634b853dc4ada6f565563d82f51",
@@ -39434,14 +39709,14 @@
       }
     ],
     "state": "clean_source_snapshot",
-    "worktree_entries_sha256": "8220b89f8771355756f557488e5108eab31c7cb904a1ba747799eb71ed02dc03"
+    "worktree_entries_sha256": "888256402414f89ae61a739b01ab8b40bb52cea3271a7c7467beba2f8b64b263"
   },
   "summary": {
     "clean": true,
-    "entry_count": 715,
+    "entry_count": 720,
     "index_changed_entry_count": 0,
-    "indexed_entry_count": 508,
-    "parent_entry_count": 508,
+    "indexed_entry_count": 513,
+    "parent_entry_count": 513,
     "recursive_gitlink_entry_count": 207,
     "untracked_entry_count": 0,
     "worktree_changed_entry_count": 0

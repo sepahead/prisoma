@@ -93,10 +93,10 @@
       ],
       "content_bindings": [
         {
-          "bytes": 100052,
-          "inventory_entry_sha256": "6733494f1a75011296dabda877513f3abba42953099c3d3a241ff5f48307d7f4",
+          "bytes": 100654,
+          "inventory_entry_sha256": "caa95cc49fb72b589683d21760379a4b9ea5b696f7cf0bbf1e841a60f27f44d1",
           "path": "Cargo.lock",
-          "sha256": "4c4d7f876321b3aae626e4652c7d6db5805e7bc74cd863b643eb739cbc37aee6"
+          "sha256": "a3928574064e065d77eb079aeb0e7b51b58d24c66b2fb34187ea019e699a8a15"
         },
         {
           "bytes": 2121,
@@ -235,10 +235,10 @@
       ],
       "content_bindings": [
         {
-          "bytes": 62110,
-          "inventory_entry_sha256": "d5929d1bc745db49747d2d985b8ded4a25426cd5d3cb5e586d78f09ce791771a",
+          "bytes": 62147,
+          "inventory_entry_sha256": "d5b6c5e188ceb993d7e0fdeef490458e8b033892e05ca4a3d16e33e4517f8f3f",
           "path": "protocols/capability_matrix_current_v1.json",
-          "sha256": "801a55b1d060785372a87998c1fc1512e5a4eeebad95217b9258a3f4ef490fb6"
+          "sha256": "6f3b85ba40e714ca83722822e163fd4c82e29bd2d6485dfe71eb74d7e9bb7dfb"
         },
         {
           "bytes": 21113,
@@ -577,7 +577,7 @@
   "record_type": "candidate_claim_to_evidence_ledger",
   "release_version": "0.9.0",
   "schema_version": "prisoma.release-candidate/0.1.0",
-  "source_state_sha256": "859bacd1e3c11df98a0a814f47c685ed375ae5462b903d250d9aabce08249158",
+  "source_state_sha256": "32cb122d1af30af74e1a0bd2144fe5e27ad93085e9adeedb70120703e1cc06ab",
   "status_contract": {
     "scientific_statuses": [
       "blocked_not_established",
