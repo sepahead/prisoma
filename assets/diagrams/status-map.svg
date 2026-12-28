@@ -1,69 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img"
-     font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" aria-labelledby="smTitle smDesc">
+     font-family="'Source Sans Pro','Source Sans 3',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" aria-labelledby="smTitle smDesc">
   <title id="smTitle">Prisoma status map — engineering state, not a research result</title>
   <desc id="smDesc">Three horizontal bands. Band 1 is the unfrozen W1 and W2 primary-claim gate plus the preserved measure-specific H3 gates. Band 2 shows runnable software plumbing, including the native exact-fork world-model reference, Agent Bridge, Rapier, run logs, Rerun conversion, the offline analysis harness, SAFE and attribution references, and H1/H2 references. Band 3 shows unimplemented learned-model qualification, W1-W3 empirical studies, and real-capture diagnostic claims. Runnable plumbing is not a scientific pass.</desc>
 
   <!-- Opaque background -->
   <rect x="8" y="8" width="1264" height="784" rx="16"
-        fill="#0f172a" stroke="#334155" stroke-width="2"/>
+        fill="#0D1826" stroke="#2C435D" stroke-width="2"/>
 
   <!-- Title -->
   <text x="640" y="50" text-anchor="middle" font-size="24" font-weight="bold"
-        fill="#e5e7eb">Prisoma status map — engineering state, not a research result</text>
+        fill="#FAF8F2">Prisoma status map — engineering state, not a research result</text>
 
   <!-- ======================= Band 1: scientific gates ======================= -->
   <g>
     <title>Band 1 — primary scientific gates — unfrozen</title>
     <rect x="150" y="80" width="1090" height="130" rx="12"
-          fill="#131e35" stroke="#fbbf24" stroke-width="2"/>
-    <text x="170" y="106" font-size="17" font-weight="bold" fill="#fbbf24">Primary scientific gates — unfrozen</text>
+          fill="#112031" stroke="#DCA520" stroke-width="2"/>
+    <text x="170" y="106" font-size="17" font-weight="bold" fill="#EADBB9">Primary scientific gates — unfrozen</text>
     <rect x="190" y="118" width="1010" height="74" rx="10"
-          fill="#1e293b" stroke="#fbbf24" stroke-width="2" stroke-dasharray="7 5"/>
-    <text x="695" y="151" text-anchor="middle" font-size="16" fill="#e5e7eb">W1/W2: no freeze, learned model, pilot, or result</text>
-    <text x="695" y="175" text-anchor="middle" font-size="15" fill="#e5e7eb">Preserved H3: population open; measure not adjudicated; estimator/application blocked</text>
+          fill="#142336" stroke="#DCA520" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="695" y="151" text-anchor="middle" font-size="16" fill="#FAF8F2">W1/W2: no freeze, learned model, pilot, or result</text>
+    <text x="695" y="175" text-anchor="middle" font-size="15" fill="#D2DEE6">Preserved H3: population open; measure not adjudicated; estimator/application blocked</text>
   </g>
 
   <!-- ======================= Band 2: runnable today ======================= -->
   <g>
     <title>Band 2 — Runnable today: software references, not learned-model evidence</title>
     <rect x="150" y="230" width="1090" height="290" rx="12"
-          fill="#131e35" stroke="#34d399" stroke-width="2"/>
-    <text x="170" y="256" font-size="17" font-weight="bold" fill="#34d399">Runnable today — software references, not learned-model evidence</text>
+          fill="#112031" stroke="#4EC6C2" stroke-width="2"/>
+    <text x="170" y="256" font-size="17" font-weight="bold" fill="#4EC6C2">Runnable today — software references, not learned-model evidence</text>
 
     <!-- Row 1 -->
     <rect x="170" y="272" width="340" height="104" rx="10"
-          fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
-    <text x="340" y="315" text-anchor="middle" font-size="16" fill="#e5e7eb">
+          fill="#142336" stroke="#4EC6C2" stroke-width="1.5"/>
+    <text x="340" y="315" text-anchor="middle" font-size="16" fill="#FAF8F2">
       <tspan x="340" dy="0">Native exact-fork world-model</tspan>
       <tspan x="340" dy="22">decision-contract reference</tspan>
     </text>
 
     <rect x="525" y="272" width="340" height="104" rx="10"
-          fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
-    <text x="695" y="304" text-anchor="middle" font-size="16" fill="#e5e7eb">
+          fill="#142336" stroke="#4EC6C2" stroke-width="1.5"/>
+    <text x="695" y="304" text-anchor="middle" font-size="16" fill="#FAF8F2">
       <tspan x="695" dy="0">Agent Bridge + Rapier</tspan>
       <tspan x="695" dy="22">run log + replay + Rerun view</tspan>
     </text>
 
     <rect x="880" y="272" width="340" height="104" rx="10"
-          fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
-    <text x="1050" y="304" text-anchor="middle" font-size="16" fill="#e5e7eb">
+          fill="#142336" stroke="#4EC6C2" stroke-width="1.5"/>
+    <text x="1050" y="304" text-anchor="middle" font-size="16" fill="#FAF8F2">
       <tspan x="1050" dy="0">Offline (V,L,D,A) harness</tspan>
       <tspan x="1050" dy="22">+ SAFE reference producer</tspan>
     </text>
 
     <!-- Row 2 -->
     <rect x="170" y="392" width="517" height="104" rx="10"
-          fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
-    <text x="428" y="435" text-anchor="middle" font-size="16" fill="#e5e7eb">
+          fill="#142336" stroke="#4EC6C2" stroke-width="1.5"/>
+    <text x="428" y="435" text-anchor="middle" font-size="16" fill="#FAF8F2">
       <tspan x="428" dy="0">Attribution reference + NCP observer</tspan>
       <tspan x="428" dy="22">optional diagnostics; off critical path</tspan>
     </text>
 
     <rect x="703" y="392" width="517" height="104" rx="10"
-          fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
-    <text x="961" y="435" text-anchor="middle" font-size="16" fill="#e5e7eb">
+          fill="#142336" stroke="#4EC6C2" stroke-width="1.5"/>
+    <text x="961" y="435" text-anchor="middle" font-size="16" fill="#FAF8F2">
       <tspan x="961" dy="0">H1 Protocol A + H2 fixed-horizon</tspan>
       <tspan x="961" dy="22">synthetic arithmetic references</tspan>
     </text>
@@ -73,24 +73,24 @@
   <g>
     <title>Band 3 — Unimplemented or blocked scientific work</title>
     <rect x="150" y="590" width="1090" height="140" rx="12"
-          fill="#131e35" stroke="#f87171" stroke-width="2" stroke-dasharray="8 6"/>
-    <text x="170" y="616" font-size="17" font-weight="bold" fill="#f87171">Unimplemented or blocked scientific work</text>
+          fill="#112031" stroke="#E0867B" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="170" y="616" font-size="17" font-weight="bold" fill="#E0867B">Unimplemented or blocked scientific work</text>
 
     <rect x="170" y="632" width="340" height="80" rx="10"
-          fill="#1e293b" stroke="#f87171" stroke-width="2" stroke-dasharray="7 5"/>
-    <text x="340" y="668" text-anchor="middle" font-size="16" fill="#e5e7eb">M4 learned-model qualification</text>
-    <text x="340" y="690" text-anchor="middle" font-size="14" fill="#e5e7eb">MPS + exact CEM</text>
+          fill="#142336" stroke="#E0867B" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="340" y="668" text-anchor="middle" font-size="16" fill="#FAF8F2">M4 learned-model qualification</text>
+    <text x="340" y="690" text-anchor="middle" font-size="14" fill="#D2DEE6">MPS + exact CEM</text>
 
     <rect x="525" y="632" width="340" height="80" rx="10"
-          fill="#1e293b" stroke="#f87171" stroke-width="2" stroke-dasharray="7 5"/>
-    <text x="695" y="678" text-anchor="middle" font-size="16" fill="#e5e7eb">W1 / W2 / W3 empirical studies</text>
+          fill="#142336" stroke="#E0867B" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="695" y="678" text-anchor="middle" font-size="16" fill="#FAF8F2">W1 / W2 / W3 empirical studies</text>
 
     <rect x="880" y="632" width="340" height="80" rx="10"
-          fill="#1e293b" stroke="#f87171" stroke-width="2" stroke-dasharray="7 5"/>
-    <text x="1050" y="668" text-anchor="middle" font-size="16" fill="#e5e7eb">Real capture + EC1 / H1–H4</text>
-    <text x="1050" y="690" text-anchor="middle" font-size="14" fill="#e5e7eb">preserved diagnostic family</text>
+          fill="#142336" stroke="#E0867B" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="1050" y="668" text-anchor="middle" font-size="16" fill="#FAF8F2">Real capture + EC1 / H1–H4</text>
+    <text x="1050" y="690" text-anchor="middle" font-size="14" fill="#D2DEE6">preserved diagnostic family</text>
   </g>
 
   <!-- Footer caption -->
-  <text x="640" y="766" text-anchor="middle" font-size="15" fill="#cbd5e1">Runnable plumbing is not a scientific pass. Gate verdicts stay separate from software readiness.</text>
+  <text x="640" y="766" text-anchor="middle" font-size="15" fill="#94A8B8">Runnable plumbing is not a scientific pass. Gate verdicts stay separate from software readiness.</text>
 </svg>

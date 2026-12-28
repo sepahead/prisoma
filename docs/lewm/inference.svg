@@ -3,15 +3,15 @@
   <desc id="desc">Actual PushT pixels enter a pinned visual encoder. Two separately identified model implementations forecast candidate action sequences. A goal score drives thirty rounds of cross-entropy search. Every proposal and forecast is recorded. Raw action execution remains disabled until a source-bound action scaler is available.</desc>
   <defs>
     <style>
-      text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;fill:#16283d}
-      .heading{font-size:38px;font-weight:750}.sub{font-size:22px;fill:#43576d}
-      .name{font-size:24px;font-weight:700}.body{font-size:21px}.small{font-size:18px;fill:#43576d}
-      .box{fill:#f6f9fd;stroke:#9db3cc;stroke-width:2;rx:16}
-      .edge{fill:none;stroke:#235aa6;stroke-width:3}
-      .audit{fill:none;stroke:#566b81;stroke-width:2;stroke-dasharray:4 7}
+      text{font-family:'Source Sans Pro','Source Sans 3',system-ui,-apple-system,Segoe UI,sans-serif;fill:#2C3E50}
+      .heading{font-size:38px;font-weight:750;fill:#1F3F60}.sub{font-size:22px;fill:#596A73}
+      .name{font-size:24px;font-weight:700;fill:#1F3F60}.body{font-size:21px}.small{font-size:18px;fill:#596A73}
+      .box{fill:#FCFBF7;stroke:#D2E0E2;stroke-width:2;rx:16}
+      .edge{fill:none;stroke:#1F3F60;stroke-width:3}
+      .audit{fill:none;stroke:#596A73;stroke-width:2;stroke-dasharray:4 7}
     </style>
   </defs>
-  <rect width="1600" height="850" fill="#fff"/>
+  <rect width="1600" height="850" rx="20" fill="#F7F3E9" stroke="#D2E0E2" stroke-width="2"/>
   <text class="heading" x="60" y="66">From pixels to a scored action sequence</text>
   <text class="sub" x="60" y="106">Pinned LeWorldModel · local M4 engineering candidate · scientific gates remain open</text>
 
@@ -48,8 +48,8 @@
   <path class="edge" d="M975 267H1020"/><path class="edge" d="M1265 267H1310"/>
 
   <path class="edge" d="M1425 362V417H840V362"/>
-  <path fill="#235aa6" d="M365 259L380 267L365 275Z M690 259L705 267L690 275Z M1005 259L1020 267L1005 275Z M1295 259L1310 267L1295 275Z M832 377L840 362L848 377Z"/>
-  <rect x="974" y="395" width="330" height="42" fill="#fff"/>
+  <path fill="#1F3F60" d="M365 259L380 267L365 275Z M690 259L705 267L690 275Z M1005 259L1020 267L1005 275Z M1295 259L1310 267L1295 275Z M832 377L840 362L848 377Z"/>
+  <rect x="974" y="395" width="330" height="42" fill="#F7F3E9"/>
   <text class="body" x="994" y="423">Updated mean and sample scale</text>
 
   <rect class="box" x="60" y="480" width="470" height="270"/>
@@ -68,8 +68,8 @@
   <text class="small" x="589" y="688">CPU/MPS controls compare values and order.</text>
   <text class="small" x="589" y="721">Passing arithmetic does not prove model quality.</text>
 
-  <rect x="1070" y="480" width="470" height="270" rx="16" fill="#fff8ed" stroke="#ac762c" stroke-width="2"/>
-  <text class="name" x="1094" y="523">Execution boundary</text>
+  <rect x="1070" y="480" width="470" height="270" rx="16" fill="#FBF4E4" stroke="#B28218" stroke-width="2"/>
+  <text class="name" x="1094" y="523" style="fill:#916400">Execution boundary</text>
   <text class="body" x="1094" y="568">The first plan executes no action.</text>
   <text class="body" x="1094" y="607">Standardized proposals need a valid scaler.</text>
   <text class="small" x="1094" y="655">Raw support must be checked after inversion.</text>

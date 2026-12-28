@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470" role="img" aria-labelledby="title desc">
 <title id="title">Prisoma capture of an NCP 2 closed-loop run</title>
 <desc id="desc">A CREBAIN loop run holds a manifest and one NCP 2 transcript for each session. The import checks every transcript with the NCP 2 verifier, then checks the causal chain from each world observation through the controller responses to the next world step, and only then writes a new journal whose records are chained by digest. A separate verification checks a journal without the run.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#35506d"/></marker><style>text{font-family:Arial,Helvetica,sans-serif;fill:#172b45}.title{font-size:26px;font-weight:700}.label{font-size:19px;font-weight:700}.body{font-size:16px}.small{font-size:15px}.box{fill:white;stroke:#aec0d2;stroke-width:2}.flow{fill:none;stroke:#35506d;stroke-width:2.5;marker-end:url(#arrow)}</style></defs>
-<rect width="1100" height="470" rx="20" fill="#f3f6fa"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1F3F60"/></marker><style>text{font-family:'Source Sans Pro','Source Sans 3',Arial,Helvetica,sans-serif;fill:#2C3E50}.title{font-size:26px;font-weight:700;fill:#1F3F60}.label{font-size:19px;font-weight:700;fill:#1F3F60}.body{font-size:16px}.small{font-size:15px;fill:#596A73}.box{fill:#FCFBF7;stroke:#D2E0E2;stroke-width:2}.flow{fill:none;stroke:#1F3F60;stroke-width:2.5;marker-end:url(#arrow)}</style></defs>
+<rect width="1100" height="470" rx="20" fill="#F7F3E9" stroke="#D2E0E2" stroke-width="1.5"/>
 <text class="title" x="38" y="48">Prisoma · NCP 2 loop capture</text>
-<text class="body" x="38" y="78">Check the whole run first · then write one journal · verify it later without the run</text>
+<text class="body" x="38" y="78" style="fill:#596A73">Check the whole run first · then write one journal · verify it later without the run</text>
 <rect class="box" x="38" y="110" width="226" height="210" rx="12"/>
 <text class="label" x="58" y="146">1. Loop run</text><text class="body" x="58" y="181">manifest.json</text><text class="body" x="58" y="210">One transcript for</text><text class="body" x="58" y="234">each world and</text><text class="body" x="58" y="258">each controller</text><text class="small" x="58" y="298">Written by crebain-ncp-loop</text>
 <rect class="box" x="300" y="110" width="226" height="210" rx="12"/>
@@ -17,6 +17,6 @@
 <path class="flow" d="M528 215 H560"/>
 <path class="flow" d="M790 215 H822"/>
 <rect class="box" x="38" y="350" width="1024" height="86" rx="12"/>
-<text class="label" x="58" y="383">verify JOURNAL</text>
+<text class="label" x="58" y="383" style="fill:#1F6968">verify JOURNAL</text>
 <text class="body" x="58" y="412">Checks every record digest, the chain, the order of the steps, and the finish record. The records are not signed.</text>
 </svg>
