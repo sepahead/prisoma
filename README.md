@@ -21,6 +21,8 @@ The [v13.0 grand plan](grandplan.md) owns the research design.
   <img src="assets/experiment-workflow.svg" width="1200" alt="Prisoma experiment: freeze one state and candidate actions, commit forecasts, execute the selection through Agent Bridge, then label independent restored branches. LeWM inference and CREBAIN integration have separate evidence boundaries.">
 </picture>
 
+<a href="https://raw.githubusercontent.com/sepahead/prisoma/main/assets/figures/experiment-workflow.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a>
+
 [Read the workflow and mathematics](docs/EXPERIMENT_WORKFLOW.md) ·
 [Wide SVG](assets/experiment-workflow.svg) ·
 [Mobile SVG](assets/experiment-workflow-mobile.svg) ·

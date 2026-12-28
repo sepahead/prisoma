@@ -107,7 +107,8 @@
       "when": "before publication",
       "command": "just check",
       "cost": "full"
-    }
+    },
+    {"id": "zoom-figures", "when": "README.md, a README figure source, assets/zoom.svg or assets/figures/ changes", "command": "python3 -IBS scripts/zoom_figures.py --check", "cost": "fast"}
   ],
   "generated": [
     {
@@ -121,7 +122,8 @@
     {
       "path": "docs/CAPABILITY_MATRIX.md",
       "regenerate": "uv run --no-sync python scripts/generate_capability_matrix.py --write"
-    }
+    },
+    {"path": "assets/figures/", "regenerate": "python3 scripts/zoom_figures.py --write (needs rsvg-convert and Pillow); README zoom buttons open these opaque PNGs"}
   ],
   "frozen": [
     {
