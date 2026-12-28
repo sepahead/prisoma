@@ -340,10 +340,10 @@
         "disposition": "OPEN_NOT_REVIEWED",
         "evidence": [],
         "generated": false,
-        "git_blob_id": "a6a06ad4e44f253fecc3c08f78fc392fab204f88",
+        "git_blob_id": "d94b29a0bf4b46fea0722dfddbb32aa925ea2dd0",
         "independent_reviewer": null,
         "language": "YAML",
-        "line_count": 838,
+        "line_count": 851,
         "notes": "Inventory only; substantive file review and requirement closure are not claimed.",
         "path": ".github/workflows/ci.yml",
         "public_surface": false,
@@ -351,20 +351,20 @@
         "reviewer": null,
         "science_critical": false,
         "security_critical": true,
-        "sha256": "622f5a28a4a960c89e357000b3b00b12732a34bb3175776b2e8748c901c48a19",
+        "sha256": "295523184066c119324fbac663bf620c0ee6e16aca465518961916b423b3d465",
         "tests": [],
         "updated_at": null
       },
       "head": {
         "mode": "100644",
         "object_type": "blob",
-        "oid": "a6a06ad4e44f253fecc3c08f78fc392fab204f88"
+        "oid": "d94b29a0bf4b46fea0722dfddbb32aa925ea2dd0"
       },
       "index": {
-        "bytes": 58184,
-        "content_sha256": "622f5a28a4a960c89e357000b3b00b12732a34bb3175776b2e8748c901c48a19",
+        "bytes": 58832,
+        "content_sha256": "295523184066c119324fbac663bf620c0ee6e16aca465518961916b423b3d465",
         "mode": "100644",
-        "oid": "a6a06ad4e44f253fecc3c08f78fc392fab204f88"
+        "oid": "d94b29a0bf4b46fea0722dfddbb32aa925ea2dd0"
       },
       "index_state": "unchanged",
       "inventory_origin": {
@@ -375,14 +375,14 @@
       },
       "path": ".github/workflows/ci.yml",
       "working_tree": {
-        "bytes": 58184,
+        "bytes": 58832,
         "gitlink_head": null,
         "gitlink_status_sha256": null,
         "kind": "regular",
-        "line_count": 838,
+        "line_count": 851,
         "link_target": null,
         "mode": "100644",
-        "sha256": "622f5a28a4a960c89e357000b3b00b12732a34bb3175776b2e8748c901c48a19"
+        "sha256": "295523184066c119324fbac663bf620c0ee6e16aca465518961916b423b3d465"
       },
       "worktree_state": "unchanged"
     },
@@ -39693,12 +39693,12 @@
   "repository": "https://github.com/sepahead/prisoma",
   "schema_version": "prisoma.release-candidate/0.1.0",
   "source": {
-    "candidate_state_sha256": "32cb122d1af30af74e1a0bd2144fe5e27ad93085e9adeedb70120703e1cc06ab",
+    "candidate_state_sha256": "b34ebf0b8883a3c36bbee9564585b51c674d07185bfede8e3304556d225671a1",
     "clean": true,
     "explicit_source_arguments_required": true,
-    "head_commit": "1c17022f0223039945e70905a276ae9ba7db170c",
-    "head_tree": "8d06381e425c77e5cdef4e92bf90af87526635af",
-    "index_entries_sha256": "b20c95ee8338cd514bd162368ea1dd23d4f192da83f40ec5f966058864e5c054",
+    "head_commit": "bfa476352d5dc6f1d91de6984b95feb91cc29436",
+    "head_tree": "53192fe7dbf6f30f6b1823283c30b75b96a2067c",
+    "index_entries_sha256": "2fd5a74d3503d75039f97e2e07f1f2626bd658b57bda2909299430414fdd4dde",
     "recursive_gitlinks": [
       {
         "commit": "796c11e70f009634b853dc4ada6f565563d82f51",
@@ -39709,7 +39709,7 @@
       }
     ],
     "state": "clean_source_snapshot",
-    "worktree_entries_sha256": "888256402414f89ae61a739b01ab8b40bb52cea3271a7c7467beba2f8b64b263"
+    "worktree_entries_sha256": "323ae3a5253733bf1ac7506bf9fdf4fb4612a60f8c11523105fd12d09065e5e5"
   },
   "summary": {
     "clean": true,
